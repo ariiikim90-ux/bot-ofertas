@@ -12,27 +12,27 @@
  "maximus:SL-120W": {
   "price": 10505.0,
   "alerted": 10505.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:7g675q": {
   "price": 216027.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:ldpbpi": {
   "price": 151394.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:5901969444353": {
   "price": 51931.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:5901969445374": {
   "price": 46489.0,
   "alerted": 46274.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:EN47190": {
   "price": 45672.0,
@@ -42,7 +42,7 @@
  "maximus:FAN-SUPERNOVA": {
   "price": 9911.0,
   "alerted": 9923.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:Lovingcool-LC-X1210W-White": {
   "price": 42525.0,
@@ -52,12 +52,12 @@
  "maxTecno:36ueb7": {
   "price": 1469540.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:g4ijww": {
   "price": 1251068.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:5901969425307": {
   "price": 100505.0,
@@ -72,7 +72,7 @@
  "maximus:5901969444544": {
   "price": 89879.0,
   "alerted": 89879.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:5901969449389": {
   "price": 76896.0,
@@ -82,17 +82,17 @@
  "slotOne:gkk83f": {
   "price": 202038.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "portalTech:a57232": {
   "price": 210000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "noxie:u19j2j": {
   "price": 239998.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:17358": {
   "price": 216719.0,
@@ -102,12 +102,12 @@
  "hydraxtreme:cskjwf": {
   "price": 210000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:t7hv7k": {
   "price": 303949.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hypergaming:2a1b9b": {
   "price": 229600.0,
@@ -115,29 +115,29 @@
   "seen": 1795501461
  },
  "enjoyComputer:wc-34202": {
-  "price": 226140.0,
+  "price": 226100.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:nk6psg": {
   "price": 239990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "katech:k56ve2": {
   "price": 274750.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:gp2p36": {
   "price": 228553.0,
   "alerted": 225452.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:wggfkz": {
   "price": 239576.0,
   "alerted": 226467.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:18630": {
   "price": 260100.0,
@@ -147,22 +147,22 @@
  "tryHardware:csjjc8": {
   "price": 235249.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:MEM703": {
   "price": 233217.0,
   "alerted": 242.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:MEM675": {
   "price": 244465.0,
   "alerted": 223.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardcore:wc-98043": {
   "price": 244500.0,
   "alerted": 165.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:PSD58G560082": {
   "price": 243494.0,
@@ -172,27 +172,27 @@
  "silverHard:oe6rdb": {
   "price": 248203.0,
   "alerted": 234456.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvtudp": {
   "price": 266445.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:487xf6": {
   "price": 266445.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvwzrc": {
   "price": 234000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:a68tzn": {
   "price": 234000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:ngh4yu": {
   "price": 240570.0,
@@ -202,32 +202,32 @@
  "silverHard:ufdqit": {
   "price": 252949.0,
   "alerted": 238958.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:MEM721": {
   "price": 253268.0,
   "alerted": 240.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardcore:wc-109743": {
   "price": 272210.0,
   "alerted": 167.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:ki63mk": {
   "price": 249990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mmcomputacion:6s8l76": {
-  "price": 256950.0,
+  "price": 247150.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-32463": {
   "price": 255990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvefr7": {
   "price": 246062.0,
@@ -247,7 +247,7 @@
  "amonpulTeam:iar9u3": {
   "price": 255546.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:he1mj0": {
   "price": 270798.0,
@@ -257,37 +257,37 @@
  "scpHardStore:MEM957": {
   "price": 258112.0,
   "alerted": 245.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:76dlf3": {
   "price": 249186.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "liontech:o98od4": {
   "price": 246000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardcore:wc-81889": {
   "price": 285250.0,
   "alerted": 160.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "katech:93pmjc": {
   "price": 261040.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compel:1ar5rd": {
   "price": 296060.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:13641": {
   "price": 265500.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:v3931x": {
   "price": 270798.0,
@@ -297,12 +297,12 @@
  "amonpulTeam:vvlnmb": {
   "price": 305651.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:740617332841": {
   "price": 269120.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvyaiw": {
   "price": 230880.0,
@@ -317,52 +317,52 @@
  "hardloots:d5i6va": {
   "price": 260639.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardloots:sj8h5c": {
   "price": 260639.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:n17kfr": {
   "price": 263059.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:qd39nj": {
   "price": 263059.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:8s65sn": {
   "price": 262520.0,
   "alerted": 256837.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:uvsljn": {
   "price": 262520.0,
   "alerted": 256837.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "spaceVideojuegos:j6g8ts": {
   "price": 272000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "katech:wleyu": {
   "price": 264720.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "auragamer:hne6sp": {
   "price": 251816.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "auragamer:o1ch7x": {
   "price": 251816.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "goldenTech:ocyp9a": {
   "price": 280612.0,
@@ -372,72 +372,72 @@
  "gamerfactory:cdfair": {
   "price": 292700.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:MEM706": {
   "price": 267878.0,
   "alerted": 254.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:MEM707": {
   "price": 267878.0,
   "alerted": 254.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compel:ws13y1": {
   "price": 299197.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-30867": {
   "price": 269970.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-30868": {
   "price": 269970.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mmcomputacion:ho809p": {
   "price": 272600.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "spaceVideojuegos:xii1v5": {
   "price": 282000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:c1xzo9": {
   "price": 272200.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:2l9nv9": {
   "price": 276679.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gorilaGames:4k4lgb": {
-  "price": 286750.0,
+  "price": 285850.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hypergaming:z3edhf": {
   "price": 285500.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:8c7hz0": {
   "price": 273815.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:cmhv2n": {
   "price": 273815.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingPoint:7403tl": {
   "price": 286328.0,
@@ -447,17 +447,17 @@
  "mmcomputacion:369ja1": {
   "price": 281350.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bithard:8z3gp": {
   "price": 270292.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bithard:t3eaht": {
   "price": 270292.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "integradosargentinos:124083": {
   "price": 269900.0,
@@ -467,22 +467,22 @@
  "venex:dhb1rd": {
   "price": 299990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "shopGamer:vvjpi8": {
   "price": 304828.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:b2vbba": {
   "price": 277652.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "shopGamer:3nq41e": {
   "price": 308058.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:fwbujm": {
   "price": 285504.0,
@@ -492,7 +492,7 @@
  "black:197639": {
   "price": 278042.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:9p87zl": {
   "price": 289080.0,
@@ -502,17 +502,17 @@
  "hypergaming:o3kt5y": {
   "price": 292300.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvegec": {
   "price": 283230.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:NFO-2153": {
   "price": 33484.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:PC-ML1-ARMADA-GAMER": {
   "price": 422496.0,
@@ -522,7 +522,7 @@
  "maximus:GV-N5060WF2MAX-OC-8GD": {
   "price": 999691.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:PC-ML13-ARMADA-GAMER": {
   "price": 1269623.0,
@@ -532,37 +532,37 @@
  "xtpc:9dgt5d": {
   "price": 283230.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:w23nen": {
   "price": 281290.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingPoint:3mtoj0": {
   "price": 282358.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingPoint:zhss39": {
   "price": 282358.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gorilaGames:10480j": {
-  "price": 283250.0,
+  "price": 282350.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gorilaGames:hcev8c": {
-  "price": 283250.0,
+  "price": 282350.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dveged": {
   "price": 285644.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:iedqmu": {
   "price": 285644.0,
@@ -572,112 +572,112 @@
  "shopGamer:8cvzzc": {
   "price": 289430.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:qsong3": {
   "price": 299964.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:pbw2jz": {
   "price": 299125.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:37417": {
   "price": 290000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:37419": {
   "price": 290000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "shopGamer:v2ezia": {
   "price": 289430.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:arch09": {
   "price": 328422.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:29jzg5": {
   "price": 354994.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "katech:d6lgth": {
   "price": 317010.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:wbgd7y": {
   "price": 320123.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:do3nb1": {
   "price": 323800.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:vdl978": {
   "price": 326659.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:MEM657": {
   "price": 326656.0,
   "alerted": 321.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "katech:kwxqdl": {
   "price": 272720.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "katech:l8f183": {
   "price": 272720.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:b8dyws": {
   "price": 328422.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:vja0rv": {
   "price": 353084.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:lh371o": {
   "price": 319990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:1s9a89": {
   "price": 332819.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:r9x02w": {
   "price": 354994.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:v01qjy": {
   "price": 359739.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:1zg8lo": {
   "price": 310600.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:w6pdug": {
   "price": 344749.0,
@@ -687,252 +687,252 @@
  "katech:23827q": {
   "price": 324870.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compufanStore:740617332841": {
   "price": 325750.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "goldenTech:uijsl4": {
   "price": 341371.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gorilaGames:kkbaam": {
-  "price": 330800.0,
+  "price": 329800.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:197743": {
   "price": 345028.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:KF560C36BBE-8": {
   "price": 393947.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "rminsumos:6904": {
   "price": 365999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:197744": {
   "price": 353138.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvtucu": {
   "price": 345373.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:b1rtjq": {
   "price": 345373.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:gqjb31": {
   "price": 379542.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvuiwg": {
   "price": 323100.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:ehwh39": {
   "price": 323100.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "netGaming:238983": {
   "price": 341765.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gorilaGames:i819q8": {
-  "price": 348850.0,
+  "price": 347750.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:i3zcis": {
   "price": 233000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:p46pka": {
   "price": 263300.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:197742": {
   "price": 331785.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-32484": {
   "price": 370950.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gorilaGames:dnrfv4": {
-  "price": 377050.0,
+  "price": 375900.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingPoint:9n07ri": {
   "price": 347256.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compel:c65fof": {
   "price": 375539.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:MEM658": {
   "price": 387287.0,
   "alerted": 344.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "shopGamer:vg46rr": {
   "price": 352940.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingPoint:hzmmfl": {
   "price": 375352.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compel:gtdfll": {
   "price": 377379.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "shopGamer:vm11o5": {
   "price": 381491.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-32485": {
   "price": 390140.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compel:o1eovo": {
   "price": 387649.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:KF556C36BBE-8": {
   "price": 363767.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:740617325942": {
   "price": 336891.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:ok7fil": {
   "price": 364913.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compel:gozhri": {
   "price": 388444.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:hvw9a1": {
   "price": 394438.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "shopGamer:2n9hjg": {
   "price": 388556.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:15792": {
   "price": 350100.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvf72f": {
   "price": 409483.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:niswto": {
   "price": 409483.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "shopGamer:gi8ars": {
   "price": 388556.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:x576vl": {
   "price": 228900.0,
   "alerted": 269500.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:KF556C36BBEA-8": {
   "price": 350463.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "shopGamer:i11a5n": {
   "price": 399948.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:197758": {
   "price": 377553.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:7q69r1": {
   "price": 396149.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:197695": {
   "price": 404585.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:197665": {
   "price": 437319.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:yhklri": {
   "price": 252300.0,
   "alerted": 259000.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "netGaming:239072": {
   "price": 413948.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:197727": {
   "price": 440281.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "netGaming:239071": {
   "price": 444434.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvekui": {
   "price": 489265.0,
@@ -942,12 +942,12 @@
  "black:197734": {
   "price": 458475.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "noxie:yvnrnh": {
   "price": 384999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:19240": {
   "price": 398249.0,
@@ -957,42 +957,37 @@
  "acuarioInsumos:g776im": {
   "price": 448716.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardcore:wc-106973": {
   "price": 456400.0,
   "alerted": 300.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:z6cgpr": {
   "price": 453493.0,
   "alerted": null,
-  "seen": 1795870479
- },
- "spaceVideojuegos:42qoy3": {
-  "price": 505000.0,
-  "alerted": null,
-  "seen": 1793283654
+  "seen": 1795898912
  },
  "scpHardStore:MEM722": {
   "price": 462748.0,
   "alerted": 439.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "vertexRetail:tn-295773024-1320883784": {
   "price": 55350.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "vertexRetail:tn-306820692-1363567257": {
   "price": 99999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "vertexRetail:tn-306800223-1363499047": {
   "price": 99999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:hux2it": {
   "price": 462999.0,
@@ -1002,12 +997,12 @@
  "acuarioInsumos:pzb7hk": {
   "price": 423649.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-32460": {
   "price": 459660.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvf22h": {
   "price": 495220.0,
@@ -1020,34 +1015,34 @@
   "seen": 1793627829
  },
  "gorilaGames:sr0lpr": {
-  "price": 484900.0,
+  "price": 483400.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:hnbhm5": {
   "price": 469990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:mf7br5": {
   "price": 469990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:lg1fa4": {
   "price": 476561.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "katech:dqggrj": {
   "price": 481890.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:MEM723": {
   "price": 486287.0,
   "alerted": 461.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardcore:wc-108246": {
   "price": 500800.0,
@@ -1057,7 +1052,7 @@
  "acuarioInsumos:ajjqi1": {
   "price": 468136.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "liontech:tq4rzy": {
   "price": 496000.0,
@@ -1067,7 +1062,7 @@
  "gamerfactory:ucimdj": {
   "price": 489400.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-32461": {
   "price": 485930.0,
@@ -1082,7 +1077,7 @@
  "auragamer:qnthvv": {
   "price": 474872.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:697669500777": {
   "price": 444932.0,
@@ -1097,7 +1092,7 @@
  "tryHardware:k0k1x9": {
   "price": 479809.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:434div": {
   "price": 494420.0,
@@ -1107,12 +1102,12 @@
  "wiztech:dg8x5j": {
   "price": 289000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "wiztech:mag2zj": {
   "price": 359000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "wiztech:fgb4ju": {
   "price": 399000.0,
@@ -1122,12 +1117,12 @@
  "wiztech:2mukzk": {
   "price": 465000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "wiztech:v13g48": {
   "price": 655000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:qoa983": {
   "price": 474990.0,
@@ -1154,11 +1149,6 @@
   "alerted": null,
   "seen": 1795093209
  },
- "scpHardStore:MEM704": {
-  "price": 504510.0,
-  "alerted": 498.0,
-  "seen": 1793283654
- },
  "rminsumos:3813": {
   "price": 499999.0,
   "alerted": null,
@@ -1182,17 +1172,17 @@
  "acuarioInsumos:e8tdel": {
   "price": 1157844.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:gp4zek": {
   "price": 1182990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:kg0rhb": {
   "price": 1285102.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "noxie:dpzioe": {
   "price": 1139999.0,
@@ -1202,27 +1192,27 @@
  "xtpc:hyf0to": {
   "price": 1350910.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvefok": {
-  "price": 1350910.0,
+  "price": 1311890.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA966": {
   "price": 1311329.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-37242": {
   "price": 1345390.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hypergaming:4n3can": {
   "price": 1368300.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:4719331355517": {
   "price": 1711890.0,
@@ -1232,12 +1222,12 @@
  "portalTech:4wah82": {
   "price": 1300000.0,
   "alerted": 1300000.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "portalTech:js3cpy": {
   "price": 1443000.0,
   "alerted": 1512250.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:gmar9g": {
   "price": 1523403.0,
@@ -1257,12 +1247,12 @@
  "maxTecno:ot4n5y": {
   "price": 1460718.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:7spnob": {
   "price": 1509999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "noxie:gsrp4j": {
   "price": 1339999.0,
@@ -1272,17 +1262,17 @@
  "silverHard:8dvh9c": {
   "price": 1807820.0,
   "alerted": 1415394.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:19396d": {
   "price": 1975457.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:peueqh": {
-  "price": 1527781.0,
+  "price": 2072430.0,
   "alerted": null,
-  "seen": 1795170317
+  "seen": 1795898912
  },
  "fullh4rd:dvtpyf": {
   "price": 1527781.0,
@@ -1297,7 +1287,7 @@
  "scpHardStore:VGA636": {
   "price": 1844714.0,
   "alerted": 1444279.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "noxie:gck96f": {
   "price": 1569999.0,
@@ -1307,22 +1297,22 @@
  "venex:7ylcvq": {
   "price": 1589990.0,
   "alerted": 1489990.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:mxq5vu": {
   "price": 1322749.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:202675": {
   "price": 1724269.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-28525": {
-  "price": 1740890.0,
+  "price": 1740570.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "noxie:147s9u": {
   "price": 1788735.0,
@@ -1332,12 +1322,12 @@
  "venex:a3hu4a": {
   "price": 1699999.0,
   "alerted": 1509990.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:4779ui": {
   "price": 1719990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:s0oim4": {
   "price": 1639990.0,
@@ -1347,12 +1337,12 @@
  "venex:65dxta": {
   "price": 1649999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:vv5o44": {
   "price": 1749990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "logg:rv02uf": {
   "price": 1549999.0,
@@ -1362,12 +1352,12 @@
  "tryHardware:d8lzsd": {
   "price": 1860659.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:ok60ro": {
   "price": 1749990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:97va6h": {
   "price": 1643044.0,
@@ -1397,7 +1387,7 @@
  "armyTech:789279227": {
   "price": 56585.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA651": {
   "price": 1602462.0,
@@ -1407,7 +1397,7 @@
  "spaceVideojuegos:juuoe9": {
   "price": 1709000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "logg:vh8noc": {
   "price": 1649999.0,
@@ -1422,7 +1412,7 @@
  "venex:9mvf4k": {
   "price": 1909999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvfusn": {
   "price": 1756639.0,
@@ -1432,7 +1422,7 @@
  "spaceVideojuegos:5yv1x9": {
   "price": 1831000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:a3in9x": {
   "price": 1711567.0,
@@ -1457,7 +1447,7 @@
  "rminsumos:14814": {
   "price": 1653999.0,
   "alerted": 1585999.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:cq31iw": {
   "price": 1491269.0,
@@ -1472,17 +1462,17 @@
  "spaceVideojuegos:6nq8a2": {
   "price": 1874000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "auragamer:n1tuhy": {
   "price": 1807366.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:cw2a2c": {
   "price": 1961048.0,
   "alerted": 1576789.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:rswslm": {
   "price": 935355.0,
@@ -1492,92 +1482,92 @@
  "silverHard:dx0exj": {
   "price": 850595.0,
   "alerted": 769184.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:h1ago3": {
   "price": 854661.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:ht5e55": {
   "price": 883965.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvfr3z": {
   "price": 883965.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:82h8z9": {
   "price": 1077488.0,
   "alerted": 810109.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA608": {
   "price": 867954.0,
   "alerted": 787.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:61poja": {
   "price": 1092931.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvfr3d": {
   "price": 1092931.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA635": {
   "price": 1099477.0,
   "alerted": 829.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-12552": {
   "price": 854150.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamerfactory:rge5bu": {
   "price": 1117200.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hypergaming:rlzdcj": {
   "price": 880600.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:rdw0a4": {
   "price": 1131619.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:95zos4": {
   "price": 878149.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:47l7hd": {
   "price": 949990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:xcdpcv": {
   "price": 917814.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:90hxsg": {
   "price": 999990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:pvjly6": {
   "price": 882000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "rminsumos:10394": {
   "price": 905999.0,
@@ -1587,17 +1577,17 @@
  "venex:jsoqqi": {
   "price": 999999.0,
   "alerted": 899999.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:202674": {
   "price": 998611.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:GV-R9060XTGAMING-OC-8GD": {
   "price": 895668.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "shopGamer:1pd8sp": {
   "price": 950572.0,
@@ -1612,12 +1602,12 @@
  "acuarioInsumos:8uegzs": {
   "price": 1120038.0,
   "alerted": 939757.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:6797a9": {
   "price": 1099999.0,
   "alerted": 959999.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "logg:b82feu": {
   "price": 949999.0,
@@ -1625,14 +1615,14 @@
   "seen": 1793791027
  },
  "xtpc:knqvlu": {
-  "price": 992597.0,
+  "price": 1400007.0,
   "alerted": 924240.0,
-  "seen": 1793953948
+  "seen": 1795898912
  },
  "gezatek:4ec93j": {
   "price": 64990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:d3qr1x": {
   "price": 76990.0,
@@ -1642,7 +1632,7 @@
  "gezatek:k8rx2v": {
   "price": 289990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvf47a": {
   "price": 967153.0,
@@ -1692,7 +1682,7 @@
  "auragamer:kuft6q": {
   "price": 1127476.0,
   "alerted": 1127476.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:cat0zu": {
   "price": 1146229.0,
@@ -1757,27 +1747,27 @@
  "gezatek:rzktll": {
   "price": 1399990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:18sz14": {
   "price": 1399990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:202576": {
   "price": 1502987.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:202672": {
   "price": 1571311.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:202671": {
   "price": 1598654.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:202557": {
   "price": 1387638.0,
@@ -1787,12 +1777,12 @@
  "compufanStore:812366026903": {
   "price": 70800.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compufanStore:812366026910": {
   "price": 93800.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:73lajs": {
   "price": 869990.0,
@@ -1802,22 +1792,17 @@
  "gezatek:hbhb4": {
   "price": 899990.0,
   "alerted": null,
-  "seen": 1795870479
- },
- "mexx:19gb88": {
-  "price": 878399.0,
-  "alerted": null,
-  "seen": 1793283654
+  "seen": 1795898912
  },
  "acuarioInsumos:pjpasc": {
   "price": 876662.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:3xxd5b": {
   "price": 929990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:90YV0NS0-M0AA00": {
   "price": 981833.0,
@@ -1827,22 +1812,22 @@
  "gezatek:9hdynp": {
   "price": 899990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:1ux0ua": {
   "price": 1038160.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvf1vi": {
   "price": 1038160.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "noxie:kckwyi": {
   "price": 890000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hypergaming:s846uk": {
   "price": 854885.0,
@@ -1850,14 +1835,14 @@
   "seen": 1794502393
  },
  "maximus:MSI-RTX-5060-8G-SHADOW-2X": {
-  "price": 907097.0,
+  "price": 1048265.0,
   "alerted": null,
-  "seen": 1795501461
+  "seen": 1795898912
  },
  "noxie:i6siba": {
   "price": 905000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hypergaming:39akf2": {
   "price": 863513.0,
@@ -1867,12 +1852,12 @@
  "noxie:jy7v2j": {
   "price": 909999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "rminsumos:8265": {
   "price": 979999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compufanStore:4719331356729": {
   "price": 893150.0,
@@ -1882,92 +1867,92 @@
  "silverHard:katrj5": {
   "price": 944079.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:bedhn8": {
   "price": 1019999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gorilaGames:681j6s": {
-  "price": 915100.0,
+  "price": 912300.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvfr5u": {
   "price": 1017890.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:61yox8": {
   "price": 1051870.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvf1uv": {
   "price": 1051870.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:bl7934": {
   "price": 995473.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:66jtkm": {
   "price": 961971.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardcore:wc-99536": {
   "price": 81500.0,
   "alerted": 50.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardcore:wc-99542": {
   "price": 81500.0,
   "alerted": 50.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardcore:wc-99424": {
   "price": 102690.0,
   "alerted": 63.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardcore:wc-99593": {
   "price": 105950.0,
   "alerted": 65.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardcore:wc-99393": {
   "price": 112470.0,
   "alerted": 69.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardcore:wc-99404": {
   "price": 112470.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:1sf4p4": {
   "price": 949990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:5s451a": {
   "price": 949990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA572": {
   "price": 963346.0,
   "alerted": 869.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA980": {
   "price": 981603.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:GV-N5060AERO-OC-8GD": {
   "price": 1033290.0,
@@ -1977,32 +1962,32 @@
  "enjoyComputer:wc-37056": {
   "price": 994300.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compufanStore:4711377344272": {
   "price": 950050.0,
   "alerted": 572500.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gorilaGames:im20ci": {
-  "price": 953550.0,
+  "price": 950600.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:m3dwgo": {
   "price": 969990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:yu7efy": {
   "price": 969990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:maaqs9": {
   "price": 913879.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:oyqzu1": {
   "price": 929999.0,
@@ -2012,12 +1997,12 @@
  "noxie:wtflz6": {
   "price": 959999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-36984": {
   "price": 1005740.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:9id7q8": {
   "price": 918557.0,
@@ -2042,7 +2027,7 @@
  "noxie:w5547g": {
   "price": 1085553.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:ezk0s2": {
   "price": 914769.0,
@@ -2062,22 +2047,22 @@
  "gezatek:np92h8": {
   "price": 989990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "noxie:bju4ok": {
   "price": 974998.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:kyhrth": {
-  "price": 1022340.0,
-  "alerted": null,
-  "seen": 1795870479
- },
- "fullh4rd:dvei06": {
   "price": 1004710.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
+ },
+ "fullh4rd:dvei06": {
+  "price": 1022340.0,
+  "alerted": null,
+  "seen": 1795898912
  },
  "tryHardware:yxm5az": {
   "price": 1037869.0,
@@ -2087,7 +2072,7 @@
  "crosshairGaming:hrxfsf": {
   "price": 995338.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:6f9d2q": {
   "price": 1031410.0,
@@ -2102,22 +2087,22 @@
  "silverHard:37f3s2": {
   "price": 1076394.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:jcrks": {
   "price": 1082137.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:hlurba": {
   "price": 994990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:cz89ne": {
   "price": 994990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA499": {
   "price": 1004276.0,
@@ -2132,17 +2117,12 @@
  "crosshairGaming:zch70n": {
   "price": 985832.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:yzvj9": {
   "price": 966682.0,
   "alerted": null,
-  "seen": 1795870479
- },
- "xtpc:5d6wa4": {
-  "price": 1072980.0,
-  "alerted": null,
-  "seen": 1793303054
+  "seen": 1795898912
  },
  "fullh4rd:dvfqjh": {
   "price": 1072980.0,
@@ -2167,12 +2147,12 @@
  "silverHard:qzeyla": {
   "price": 987578.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:9tg0ak": {
   "price": 975273.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:97do6e": {
   "price": 999990.0,
@@ -2182,22 +2162,22 @@
  "gezatek:87ogt7": {
   "price": 969990.0,
   "alerted": 879990.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:cqgfn1": {
   "price": 986895.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:d696mn": {
   "price": 874679.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA505": {
   "price": 1098361.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA503": {
   "price": 1069990.0,
@@ -2212,37 +2192,37 @@
  "armyTech:1050783281": {
   "price": 920836.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:1c82r1": {
-  "price": 985121.0,
+  "price": 1037430.0,
   "alerted": null,
-  "seen": 1795606713
+  "seen": 1795898912
  },
  "fullh4rd:dvfo9j": {
-  "price": 1055640.0,
+  "price": 1039430.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:phg8qg": {
   "price": 1057990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvfpok": {
   "price": 1057990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compufanStore:4711377338868": {
   "price": 1014850.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:39kg54": {
   "price": 1014969.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:d3emqv": {
   "price": 949990.0,
@@ -2257,12 +2237,12 @@
  "scpHardStore:VGA568": {
   "price": 1007733.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-27313": {
-  "price": 960070.0,
+  "price": 958320.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:ndmzmw": {
   "price": 1072800.0,
@@ -2277,27 +2257,27 @@
  "scpHardStore:VGA528": {
   "price": 995176.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:e1py2y": {
   "price": 1109639.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA542": {
   "price": 1007035.0,
   "alerted": 954.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:n9b8ee": {
   "price": 1034887.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvf3k1": {
-  "price": 1075750.0,
+  "price": 1094620.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-12558": {
   "price": 1073080.0,
@@ -2317,22 +2297,22 @@
  "tryHardware:iljuog": {
   "price": 1003779.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:a0dl03": {
   "price": 1087890.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvegcr": {
   "price": 1087890.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardloots:r9u92h": {
   "price": 1036014.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "rminsumos:9044": {
   "price": 1010999.0,
@@ -2352,12 +2332,12 @@
  "mexx:4f6wae": {
   "price": 1038699.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:23981": {
   "price": 1097000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:oucn0k": {
   "price": 1005463.0,
@@ -2367,17 +2347,17 @@
  "silverHard:fx3p2n": {
   "price": 1044223.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "auragamer:xauyto": {
   "price": 1000948.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:18i56z": {
   "price": 1045700.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "portalTech:bvcdag": {
   "price": 1030000.0,
@@ -2387,57 +2367,57 @@
  "enjoyComputer:wc-36350": {
   "price": 1029870.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "megasoft:6w0f1u": {
   "price": 1006362.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA957": {
   "price": 1056007.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:3yqh8z": {
   "price": 1099134.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-26049": {
   "price": 1033430.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:6ki75f": {
   "price": 1055935.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:2mvy37": {
   "price": 1057446.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardloots:1la7gf": {
   "price": 1057460.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:86xxib": {
   "price": 1049990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:4jimm2": {
   "price": 1049990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:rph4j4": {
   "price": 1049990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:miupfg": {
   "price": 996369.0,
@@ -2452,62 +2432,62 @@
  "megasoft:6yuy4z": {
   "price": 1076778.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardloots:wufq9k": {
   "price": 1062977.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:c3ulqq": {
   "price": 1063717.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:58o50z": {
   "price": 1077229.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:dvhzmw": {
   "price": 1068139.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA520": {
   "price": 1065534.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:b5k63z": {
   "price": 1124817.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:hmj1m": {
   "price": 1066157.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "auragamer:tp5i6c": {
   "price": 1021669.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gorilaGames:hnki2a": {
-  "price": 1072800.0,
+  "price": 1069500.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:uc166g": {
   "price": 1071719.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardloots:rcysh3": {
   "price": 1071750.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:o0bn3g": {
   "price": 1017684.0,
@@ -2517,12 +2497,12 @@
  "xtpc:bf2sjh": {
   "price": 1118190.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvf18d": {
   "price": 1118190.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvfqjb": {
   "price": 1124910.0,
@@ -2532,42 +2512,42 @@
  "auragamer:lqhxs5": {
   "price": 1026998.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:d94f7o": {
   "price": 1082849.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "armyTech:1829812321": {
   "price": 1023150.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:bwzxiv": {
   "price": 1075046.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:cmrqmo": {
   "price": 1133856.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-31405": {
   "price": 1025820.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bithard:5flq5p": {
   "price": 1065521.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:naz3oz": {
   "price": 1091789.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "portalTech:3rgd0u": {
   "price": 1115000.0,
@@ -2577,32 +2557,32 @@
  "rminsumos:15373": {
   "price": 1092999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:x0q9ef": {
   "price": 1080564.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:imkjgi": {
   "price": 1081664.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "auragamer:z3hlee": {
   "price": 1035475.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:w7chsb": {
   "price": 1130110.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvfqji": {
   "price": 1130110.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:ddsk5s": {
   "price": 1092319.0,
@@ -2612,22 +2592,22 @@
  "bracatech:id8wwi": {
   "price": 1085132.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA553": {
   "price": 1132285.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:o437cd": {
   "price": 1051251.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:x909ch": {
   "price": 1132160.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "portalTech:nvdpp3": {
   "price": 1028000.0,
@@ -2637,17 +2617,17 @@
  "netGaming:250674": {
   "price": 1095964.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:8pbadj": {
   "price": 1089579.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:e7yb1c": {
   "price": 1082929.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:7ddbv7": {
   "price": 1064835.0,
@@ -2657,7 +2637,7 @@
  "bracatech:32at9s": {
   "price": 1090793.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:etiep9": {
   "price": 1076785.0,
@@ -2682,7 +2662,7 @@
  "crosshairGaming:r64zfm": {
   "price": 1088699.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:py7nry": {
   "price": 1059139.0,
@@ -2692,7 +2672,7 @@
  "scpHardStore:VGA554": {
   "price": 1096986.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:x0um9b": {
   "price": 1104574.0,
@@ -2707,27 +2687,27 @@
  "enjoyComputer:wc-27315": {
   "price": 1036840.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "bracatech:88va2e": {
   "price": 1099796.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA562": {
   "price": 1085426.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:9wicg": {
   "price": 1103000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:lcxhv6": {
   "price": 1103491.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA529": {
   "price": 1119452.0,
@@ -2737,32 +2717,27 @@
  "silverHard:r3ptz0": {
   "price": 1133606.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:dfwdbx": {
   "price": 1111475.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:l6926e": {
   "price": 1099990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:3weojl": {
   "price": 1044999.0,
   "alerted": null,
-  "seen": 1795870479
- },
- "fullh4rd:dvfqjc": {
-  "price": 1050000.0,
-  "alerted": null,
-  "seen": 1793283654
+  "seen": 1795898912
  },
  "scpHardStore:VGA555": {
   "price": 1111815.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA590": {
   "price": 1086566.0,
@@ -2772,27 +2747,22 @@
  "enjoyComputer:wc-36351": {
   "price": 1115450.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:nxhhih": {
   "price": 1114700.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:m324u2": {
   "price": 1110134.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:oy9nh0": {
   "price": 1110394.0,
   "alerted": null,
-  "seen": 1795870479
- },
- "xtpc:yat0x7": {
-  "price": 1077733.0,
-  "alerted": null,
-  "seen": 1793303054
+  "seen": 1795898912
  },
  "fullh4rd:dvf22n": {
   "price": 1077733.0,
@@ -2810,14 +2780,14 @@
   "seen": 1795335145
  },
  "gorilaGames:hn5tv1": {
-  "price": 1126450.0,
+  "price": 1123000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:9r6hqs": {
   "price": 1749999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:dc2oku": {
   "price": 1871290.0,
@@ -2832,12 +2802,12 @@
  "venex:oigoqh": {
   "price": 1749999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "logg:lhyx99": {
   "price": 1599999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:f7y5b0": {
   "price": 1780122.0,
@@ -2847,17 +2817,17 @@
  "xtpc:pzhn5y": {
   "price": 1898950.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvejcc": {
   "price": 1898950.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:nht1c4": {
   "price": 1758400.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compufanStore:4711377308205": {
   "price": 1658250.0,
@@ -2872,17 +2842,17 @@
  "logg:4zeel0": {
   "price": 1649999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:fjm5hd": {
   "price": 1872000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:roaeh5": {
   "price": 1712670.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA533": {
   "price": 1816451.0,
@@ -2892,32 +2862,32 @@
  "silverHard:4yasm1": {
   "price": 1695857.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:brns6w": {
   "price": 1652515.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "wiztech:hqx7pg": {
   "price": 1735000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:dwkdej": {
   "price": 1758636.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:czk3u9": {
   "price": 1782700.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvftdu": {
   "price": 1782700.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:cz37kk": {
   "price": 1783720.0,
@@ -2927,67 +2897,67 @@
  "crosshairGaming:aoial9": {
   "price": 1762242.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:2ao1yb": {
   "price": 1799990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:5cm0bi": {
   "price": 1779380.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvftdt": {
-  "price": 1773910.0,
+  "price": 1779380.0,
   "alerted": null,
-  "seen": 1795787042
+  "seen": 1795898912
  },
  "wiztech:qz3e74": {
   "price": 1849000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:a6ndzn": {
   "price": 1799999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA563": {
   "price": 1730467.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:shnxti": {
   "price": 1744377.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA564": {
   "price": 1794526.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:4l1svt": {
   "price": 1845800.0,
   "alerted": 1451100.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "spaceVideojuegos:r8ovdy": {
   "price": 1784000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:gsnivq": {
   "price": 1833710.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvftds": {
   "price": 1833710.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:3h4gne": {
   "price": 1783729.0,
@@ -2997,17 +2967,12 @@
  "gamerfactory:wga4op": {
   "price": 1688900.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:7j5hmh": {
   "price": 1699999.0,
   "alerted": null,
   "seen": 1793730892
- },
- "megasoft:7oqura": {
-  "price": 1729638.0,
-  "alerted": null,
-  "seen": 1793283654
  },
  "maximus:4719331355852": {
   "price": 1635017.0,
@@ -3017,12 +2982,12 @@
  "enjoyComputer:wc-11534": {
   "price": 1778640.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA557": {
   "price": 1779977.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:912-V532-009": {
   "price": 1708380.0,
@@ -3037,7 +3002,7 @@
  "crosshairGaming:2loz0o": {
   "price": 1771263.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:4719331355777": {
   "price": 1635017.0,
@@ -3052,12 +3017,12 @@
  "enjoyComputer:wc-31384": {
   "price": 1768920.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:32623": {
   "price": 1793000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:90YV0M17-M0AA00": {
   "price": 1761513.0,
@@ -3087,7 +3052,7 @@
  "fullh4rd:dwec4y": {
   "price": 96263.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:rsvapq": {
   "price": 266600.0,
@@ -3102,7 +3067,7 @@
  "xtpc:78tiw0": {
   "price": 96263.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:1k3jd2": {
   "price": 86547.0,
@@ -3147,17 +3112,17 @@
  "compugarden:hbn9di": {
   "price": 73199.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-17111": {
   "price": 267240.0,
   "alerted": 153550.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-17140": {
   "price": 224910.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:tbpbtb": {
   "price": 139219.0,
@@ -3172,7 +3137,7 @@
  "bracatech:79ecxe": {
   "price": 70559.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:tfepk5": {
   "price": 140873.0,
@@ -3182,7 +3147,7 @@
  "compugarden:bbnwi7": {
   "price": 217619.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "goldenTech:nmpugd": {
   "price": 87661.0,
@@ -3192,32 +3157,32 @@
  "maxTecno:n7iuf7": {
   "price": 226041.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:PSU343": {
   "price": 238747.0,
   "alerted": 226.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:7c2e6g": {
   "price": 198296.0,
   "alerted": 187313.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:bycb2l": {
   "price": 214680.0,
   "alerted": 119669.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:do5oxg": {
   "price": 153764.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:up0ij2": {
   "price": 254933.0,
   "alerted": 152486.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:rlbgxf": {
   "price": 172008.0,
@@ -3227,27 +3192,27 @@
  "scpHardStore:PSU302": {
   "price": 156902.0,
   "alerted": 175.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:n08g6p": {
   "price": 213619.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:birnbc": {
   "price": 207473.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "goldenTech:500hpm": {
   "price": 124877.0,
   "alerted": 114082.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mmcomputacion:96jxy0": {
   "price": 186200.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-32574": {
   "price": 110070.0,
@@ -3257,27 +3222,22 @@
  "tryHardware:jqra8e": {
   "price": 235169.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "dinobyte:rqeaqn": {
   "price": 218100.0,
   "alerted": null,
-  "seen": 1795870479
- },
- "maxTecno:nn63bj": {
-  "price": 2668.0,
-  "alerted": null,
-  "seen": 1793303054
+  "seen": 1795898912
  },
  "clickGaming:24384": {
   "price": 118000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:34gryd": {
   "price": 304666.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:9jwz6b": {
   "price": 169999.0,
@@ -3292,12 +3252,12 @@
  "compugarden:wtc1h5": {
   "price": 253229.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-17125": {
   "price": 241620.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:u6qqov": {
   "price": 118600.0,
@@ -3307,22 +3267,22 @@
  "mexx:on2ohj": {
   "price": 25999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "noxie:e1r4tf": {
   "price": 86796.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "liontech:ljp5pk": {
   "price": 167000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "liontech:wcyu60": {
   "price": 26000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maximus:22257Q": {
   "price": 72329.0,
@@ -3332,77 +3292,77 @@
  "scpHardStore:PSU345": {
   "price": 268408.0,
   "alerted": 254.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "shopGamer:9040xp": {
   "price": 130126.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "silverHard:6bn74h": {
   "price": 231534.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "silverHard:6bn74i": {
   "price": 263040.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "acuarioInsumos:6r3my4": {
   "price": 196853.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "goldenTech:frdtj2": {
   "price": 71915.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maxTecno:6tp8v0": {
   "price": 185616.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maxTecno:qu8frc": {
   "price": 263930.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maxTecno:ve6nnl": {
   "price": 299844.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "fullh4rd:dvfu6f": {
   "price": 345623.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "rocketHard:6qy97k": {
   "price": 331204.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "shopGamer:z20v5r": {
   "price": 119230.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "tryHardware:u5w9tu": {
   "price": 106789.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "xtpc:snphmq": {
   "price": 345623.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "fullh4rd:dvv1du": {
   "price": 212110.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamingCity:14510": {
   "price": 166500.0,
@@ -3412,27 +3372,27 @@
  "maxTecno:vc11ie": {
   "price": 266709.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "scpHardStore:PSU249": {
-  "price": 93390.0,
+  "price": 114561.0,
   "alerted": 102.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "silverHard:8lfjv4": {
   "price": 117104.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:203698": {
   "price": 152695.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:207315": {
   "price": 112904.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamingCity:14509": {
   "price": 179639.0,
@@ -3442,7 +3402,7 @@
  "gamingCity:18429": {
   "price": 142559.0,
   "alerted": null,
-  "seen": 1795501461
+  "seen": 1795898912
  },
  "gamingCity:5776": {
   "price": 61829.0,
@@ -3452,52 +3412,52 @@
  "gamingPoint:arrqnr": {
   "price": 130202.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gorilaGames:dc2caw": {
-  "price": 116700.0,
+  "price": 116300.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mmcomputacion:rfplh0": {
   "price": 267500.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "rminsumos:9130": {
   "price": 277999.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "scpHardStore:PSU440": {
   "price": 142497.0,
   "alerted": 139.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "silverHard:7abbhm": {
-  "price": 140439.0,
+  "price": 139647.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "tryHardware:wibw8": {
   "price": 251729.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "bithard:ccq0pe": {
   "price": 167787.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "bithard:iu4b9d": {
   "price": 270819.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "bithard:k8zcko": {
   "price": 121522.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:207243": {
   "price": 120850.0,
@@ -3507,7 +3467,7 @@
  "rminsumos:3576": {
   "price": 129999.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "wiztech:s0rav7": {
   "price": 169000.0,
@@ -3517,27 +3477,27 @@
  "rminsumos:10194": {
   "price": 111999.0,
   "alerted": 105999.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamerfactory:l5d3a3": {
   "price": 132400.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "tryHardware:dalrzq": {
   "price": 215919.0,
   "alerted": 141169.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "tryHardware:snollm": {
   "price": 150199.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:198398": {
   "price": 167324.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:198399": {
   "price": 161450.0,
@@ -3547,7 +3507,7 @@
  "black:198401": {
   "price": 183864.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:198402": {
   "price": 178942.0,
@@ -3557,22 +3517,22 @@
  "clickGaming:7929": {
   "price": 138000.0,
   "alerted": 165000.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "dinobyte:gi9ty0": {
   "price": 151400.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "dinobyte:w1278k": {
   "price": 137800.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "enjoyComputer:wc-20034": {
   "price": 132460.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "enjoyComputer:wc-20035": {
   "price": 128120.0,
@@ -3582,7 +3542,7 @@
  "enjoyComputer:wc-20038": {
   "price": 145640.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "enjoyComputer:wc-33197": {
   "price": 141930.0,
@@ -3592,92 +3552,92 @@
  "fullh4rd:dvtsyu": {
   "price": 213070.0,
   "alerted": 142580.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "fullh4rd:dvtsyv": {
   "price": 148550.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "katech:el5pn8": {
   "price": 144740.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maxTecno:1nke": {
   "price": 142835.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maxTecno:rwzoc9": {
   "price": 156951.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "portalTech:8tcsp1": {
   "price": 130000.0,
   "alerted": 118000.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "scpHardStore:WC897": {
   "price": 185402.0,
   "alerted": 121.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "scpHardStore:WC903": {
   "price": 140496.0,
   "alerted": 133.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "scpHardStore:WC904": {
   "price": 198138.0,
   "alerted": 134.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "silverHard:1147sm": {
   "price": 194175.0,
   "alerted": 131021.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "silverHard:ocdhda": {
   "price": 137686.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "thegamershop:3fkhn5": {
   "price": 145800.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "thegamershop:yspsar": {
   "price": 194600.0,
   "alerted": 138700.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "xtpc:10s3hz": {
   "price": 148550.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "xtpc:nn62r0": {
   "price": 213070.0,
   "alerted": 142580.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "scpHardStore:WC896": {
   "price": 127860.0,
   "alerted": 121.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "silverHard:4cqqc6": {
   "price": 125302.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "silverHard:f0g5fe": {
   "price": 181694.0,
   "alerted": 119728.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "armyTech:590316076": {
   "price": 107999.0,
@@ -3687,22 +3647,22 @@
  "katech:1e91t2": {
   "price": 193800.0,
   "alerted": 122570.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "katech:1pqcnk": {
   "price": 131270.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "amonpulTeam:afwoim": {
   "price": 187078.0,
   "alerted": 121685.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "amonpulTeam:owybey": {
   "price": 129020.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "armyTech:2008895723": {
   "price": 110995.0,
@@ -3712,27 +3672,27 @@
  "maxTecno:7p0vjp": {
   "price": 98000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "scpHardStore:WC830": {
   "price": 171071.0,
   "alerted": 179.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamerfactory:hyx2zc": {
   "price": 143100.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "integradosargentinos:122311": {
   "price": 349900.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "integradosargentinos:122379": {
   "price": 265900.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "portalTech:s3eu84": {
   "price": 134000.0,
@@ -3742,27 +3702,27 @@
  "gamerfactory:y00sea": {
   "price": 147400.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "fullh4rd:dvuzwo": {
   "price": 135190.0,
   "alerted": 129100.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "xtpc:mh2qqu": {
   "price": 135190.0,
   "alerted": 128280.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "portalTech:mllr5x": {
   "price": 130000.0,
   "alerted": 118000.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "dinobyte:l4lsg7": {
   "price": 371100.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maximus:Lovingcool-DP-W360-02-White": {
   "price": 139896.0,
@@ -3772,12 +3732,12 @@
  "gamerfactory:bsl4ux": {
   "price": 154300.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamerfactory:qn66ca": {
   "price": 154300.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maxTecno:254thv": {
   "price": 138116.0,
@@ -3792,27 +3752,27 @@
  "crosshairGaming:g5t4vk": {
   "price": 362359.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "hardloots:jw2agd": {
   "price": 129580.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "hardloots:k7jlav": {
   "price": 133691.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "netGaming:252720": {
   "price": 165580.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "netGaming:252721": {
   "price": 160490.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "tryHardware:heu06q": {
   "price": 25339.0,
@@ -3822,12 +3782,12 @@
  "bithard:5ow8qm": {
   "price": 136713.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "bithard:60djl4": {
   "price": 141050.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:198383": {
   "price": 31710.0,
@@ -3837,22 +3797,22 @@
  "bracatech:6r43l0": {
   "price": 136879.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "bracatech:t6ygvh": {
   "price": 132672.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gezatek:e97o77": {
   "price": 94990.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maxTecno:468djv": {
   "price": 324969.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maxTecno:84ordy": {
   "price": 353798.0,
@@ -3862,37 +3822,37 @@
  "maxTecno:akxxug": {
   "price": 324969.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "scpHardStore:WC958": {
   "price": 136151.0,
   "alerted": 129.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "scpHardStore:WC959": {
   "price": 131966.0,
   "alerted": 125.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "tryHardware:c6g5iq": {
   "price": 172549.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamingCity:16616": {
   "price": 113129.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "rminsumos:10195": {
   "price": 134999.0,
   "alerted": 126999.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "scpHardStore:WC825": {
   "price": 379394.0,
   "alerted": 329.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "shopGamer:cqjm8i": {
   "price": 342176.0,
@@ -3900,29 +3860,29 @@
   "seen": 1793659291
  },
  "shopGamer:ujaxxt": {
-  "price": 313340.0,
+  "price": 314307.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "fullh4rd:dvfpq9": {
   "price": 430420.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamingPoint:29ndjl": {
   "price": 147182.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamingPoint:eu0pi4": {
   "price": 142657.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maxTecno:vns04i": {
   "price": 181199.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maximus:4719512123454": {
   "price": 80478.0,
@@ -3940,39 +3900,39 @@
   "seen": 1793577487
  },
  "shopGamer:ow81pg": {
-  "price": 149849.0,
+  "price": 150311.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gorilaGames:tz749j": {
-  "price": 171500.0,
+  "price": 170950.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamerfactory:91qada": {
   "price": 276300.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gezatek:km6ncb": {
   "price": 129990.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gezatek:quu782": {
   "price": 129990.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gorilaGames:gxshbx": {
-  "price": 147100.0,
+  "price": 146650.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "hydraxtreme:419r1w": {
   "price": 35000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "bracatech:77txfy": {
   "price": 293376.0,
@@ -4022,12 +3982,12 @@
  "noxie:2x20zn": {
   "price": 899999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "auragamer:7a8nl4": {
   "price": 1751088.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:81hs2": {
   "price": 1773100.0,
@@ -4037,12 +3997,7 @@
  "enjoyComputer:wc-28534": {
   "price": 293730.0,
   "alerted": null,
-  "seen": 1795870479
- },
- "silverHard:4sjbh8": {
-  "price": 504377.0,
-  "alerted": null,
-  "seen": 1793303054
+  "seen": 1795898912
  },
  "enjoyComputer:wc-37227": {
   "price": 1482390.0,
@@ -4052,7 +4007,7 @@
  "enjoyComputer:wc-11532": {
   "price": 1122160.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "wiztech:5mtslg": {
   "price": 1799000.0,
@@ -4062,7 +4017,7 @@
  "scpHardStore:MEM696": {
   "price": 301921.0,
   "alerted": 295.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA639": {
   "price": 1490820.0,
@@ -4072,32 +4027,27 @@
  "bithard:2kenfy": {
   "price": 1106874.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:g3vvl6": {
   "price": 1096551.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:vof05j": {
   "price": 304529.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "shopGamer:d3z7eq": {
   "price": 300983.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:nz3ck": {
   "price": 495703.0,
   "alerted": null,
   "seen": 1793627829
- },
- "silverHard:j9kycy": {
-  "price": 504377.0,
-  "alerted": null,
-  "seen": 1793283654
  },
  "silverHard:ysbcd5": {
   "price": 1493753.0,
@@ -4122,7 +4072,7 @@
  "silverHard:eattgg": {
   "price": 1100400.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:ixl9ls": {
   "price": 1765395.0,
@@ -4132,7 +4082,7 @@
  "gamerfactory:m3y9wh": {
   "price": 1808700.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingPoint:z3v5ai": {
   "price": 303845.0,
@@ -4142,32 +4092,32 @@
  "liontech:15itq4": {
   "price": 130000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "xtpc:3ct25l": {
   "price": 1900890.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:je1uql": {
   "price": 241903.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mmcomputacion:n1igye": {
   "price": 281350.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compufanStore:PCGAMER229": {
-  "price": 1530549.0,
+  "price": 1528249.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "hypergaming:izjy8a": {
   "price": 144300.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maximus:MSI-A850GN-MAG": {
   "price": 168521.0,
@@ -4177,17 +4127,17 @@
  "silverHard:r2egr8": {
   "price": 91522.0,
   "alerted": 99386.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "crosshairGaming:8tjqif": {
   "price": 1026325.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:7damyg": {
   "price": 295882.0,
   "alerted": 243331.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:23973": {
   "price": 1014000.0,
@@ -4214,11 +4164,6 @@
   "alerted": null,
   "seen": 1793577487
  },
- "maximus:83B40008US": {
-  "price": 1249934.0,
-  "alerted": null,
-  "seen": 1793283654
- },
  "maximus:EN48845": {
   "price": 45900.0,
   "alerted": null,
@@ -4227,22 +4172,22 @@
  "bithard:pfmh55": {
   "price": 1112648.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dveezg": {
   "price": 1900890.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:xh2tnz": {
   "price": 1056047.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:wao9jc": {
   "price": 995359.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "rminsumos:16243": {
   "price": 1116999.0,
@@ -4252,7 +4197,7 @@
  "slotOne:gxvnru": {
   "price": 1092050.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA502": {
   "price": 1110471.0,
@@ -4272,17 +4217,17 @@
  "enjoyComputer:wc-11535": {
   "price": 1827280.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:esmur": {
   "price": 430861.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:198448": {
   "price": 49373.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mmcomputacion:bmicqx": {
   "price": 126600.0,
@@ -4302,7 +4247,7 @@
  "venex:kvj2om": {
   "price": 176999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:v1paij": {
   "price": 1899990.0,
@@ -4312,22 +4257,22 @@
  "venex:64gr6m": {
   "price": 2414990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:g4utjq": {
   "price": 2414990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:9xm7ge": {
   "price": 242235.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mexx:u4knpi": {
   "price": 1720979.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:j3gr28": {
   "price": 492891.0,
@@ -4347,12 +4292,12 @@
  "amonpulTeam:6g7san": {
   "price": 1074251.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:nox1ce": {
   "price": 980135.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:lqlz45": {
   "price": 1021024.0,
@@ -4362,7 +4307,7 @@
  "maxTecno:dsks4s": {
   "price": 1055315.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:8bkxzi": {
   "price": 1046299.0,
@@ -4372,7 +4317,7 @@
  "enjoyComputer:wc-25977": {
   "price": 1125940.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "amonpulTeam:38ne8d": {
   "price": 1053807.0,
@@ -4382,17 +4327,17 @@
  "mmcomputacion:220bd2": {
   "price": 129400.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:213445": {
   "price": 330945.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-34201": {
   "price": 261060.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "enjoyComputer:wc-16362": {
   "price": 1752000.0,
@@ -4407,7 +4352,7 @@
  "black:206723": {
   "price": 216098.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:198426": {
   "price": 33908.0,
@@ -4424,20 +4369,15 @@
   "alerted": null,
   "seen": 1795200265
  },
- "amonpulTeam:5xqc5b": {
-  "price": 1625086.0,
-  "alerted": null,
-  "seen": 1793283654
- },
  "bracatech:24z26n": {
   "price": 269327.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:itqav0": {
   "price": 269327.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:qs5os2": {
   "price": 493827.0,
@@ -4464,25 +4404,20 @@
   "alerted": null,
   "seen": 1793659291
  },
- "maximus:RTX-5060-8G-VENTUS-3X-OC": {
-  "price": 1002330.0,
-  "alerted": null,
-  "seen": 1793283654
- },
  "armyTech:987640516": {
   "price": 843998.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:cbncu7": {
   "price": 1094620.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-33762": {
   "price": 304510.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compufanStore:840440439158": {
   "price": 502800.0,
@@ -4492,7 +4427,7 @@
  "enjoyComputer:wc-34193": {
   "price": 1292920.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-31381": {
   "price": 1178500.0,
@@ -4522,7 +4457,7 @@
  "maximus:AX5U5600C468G-SLABRBK": {
   "price": 280281.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:203310": {
   "price": 205859.0,
@@ -4532,12 +4467,12 @@
  "armyTech:13178559": {
   "price": 869382.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "armyTech:819771972": {
   "price": 159582.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "vccitSolutions:2sq4bn": {
   "price": 434207.0,
@@ -4547,7 +4482,7 @@
  "auragamer:uit9u8": {
   "price": 1024226.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:pbut62": {
   "price": 489990.0,
@@ -4557,7 +4492,7 @@
  "mexx:d2pnx8": {
   "price": 923459.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardloots:yha2dp": {
   "price": 1024226.0,
@@ -4572,7 +4507,7 @@
  "compufanStore:4719331852771": {
   "price": 84500.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hydraxtreme:m8yqax": {
   "price": 1211750.0,
@@ -4582,17 +4517,17 @@
  "hydraxtreme:398vwo": {
   "price": 1077250.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "rminsumos:9129": {
   "price": 247999.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "megasoft:4lzts4": {
   "price": 82592.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamingPoint:dy97sc": {
   "price": 1579155.0,
@@ -4602,17 +4537,17 @@
  "gamingPoint:s1ptfw": {
   "price": 1054167.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compel:ipjx6d": {
   "price": 377379.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:kc2pdn": {
   "price": 997425.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:2vvcon": {
   "price": 487442.0,
@@ -4627,22 +4562,17 @@
  "megasoft:uru50i": {
   "price": 79218.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "hydraxtreme:og3nb8": {
   "price": 1119050.0,
   "alerted": null,
-  "seen": 1795870479
- },
- "silverHard:6h4cm5": {
-  "price": 1737361.0,
-  "alerted": null,
-  "seen": 1793283654
+  "seen": 1795898912
  },
  "silverHard:56ut4y": {
   "price": 1808288.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:17960": {
   "price": 100799.0,
@@ -4702,12 +4632,12 @@
  "xtpc:chvu0e": {
   "price": 366283.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvy95t": {
   "price": 366283.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:198319": {
   "price": 151449.0,
@@ -4717,27 +4647,27 @@
  "armyTech:1473975188": {
   "price": 914997.0,
   "alerted": 879999.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "armyTech:24252082": {
   "price": 1063812.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "armyTech:2019232465": {
   "price": 1053617.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:yj155s": {
   "price": 322594.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mmcomputacion:4ysco1": {
   "price": 1323700.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA609": {
   "price": 1113584.0,
@@ -4812,17 +4742,17 @@
  "amonpulTeam:32tdmh": {
   "price": 69343.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "portalTech:46dne": {
   "price": 311000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamerfactory:2kc6h8": {
   "price": 1459400.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:om04": {
   "price": 884990.0,
@@ -4832,7 +4762,7 @@
  "mexx:yixo4k": {
   "price": 423679.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:wzb5ee": {
   "price": 1687800.0,
@@ -4852,7 +4782,7 @@
  "mexx:siwdab": {
   "price": 967979.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:2hu8oi": {
   "price": 352481.0,
@@ -4862,27 +4792,27 @@
  "portalTech:4l17x5": {
   "price": 93000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "logg:yp1pgg": {
   "price": 849999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:v8mc76": {
   "price": 1620200.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:7s960t": {
   "price": 1809700.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compufanStore:4719331555160": {
   "price": 74100.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:18673": {
   "price": 66599.0,
@@ -4892,22 +4822,22 @@
  "gamingCity:19001": {
   "price": 929999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "goldenTech:9lpqku": {
   "price": 279945.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "goldenTech:jqnndo": {
   "price": 279945.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "rminsumos:14761": {
   "price": 314999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "armyTech:1521697496": {
   "price": 93470.0,
@@ -4917,12 +4847,12 @@
  "hydraxtreme:6zwfx7": {
   "price": 301800.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hydraxtreme:qfmri4": {
   "price": 301800.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:216429": {
   "price": 1606535.0,
@@ -4932,7 +4862,7 @@
  "black:216425": {
   "price": 1776282.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "noxie:25q8j3": {
   "price": 36722.0,
@@ -4942,32 +4872,32 @@
  "silverHard:u85u7b": {
   "price": 447164.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:MEM798": {
   "price": 456290.0,
   "alerted": 462.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-13176": {
-  "price": 145830.0,
+  "price": 145820.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "katech:c7s8mk": {
   "price": 152160.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "bracatech:cqhpcs": {
   "price": 167188.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maxTecno:5xmy6u": {
   "price": 164210.0,
   "alerted": 118799.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maximus:4713436747703": {
   "price": 304488.0,
@@ -4982,7 +4912,7 @@
  "gamerfactory:3pxlmg": {
   "price": 144200.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "crosshairGaming:bzfohb": {
   "price": 485396.0,
@@ -4995,9 +4925,9 @@
   "seen": 1793705033
  },
  "compufanStore:PCGAMER094": {
-  "price": 1687749.0,
+  "price": 1685449.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "bracatech:5uwa30": {
   "price": 841302.0,
@@ -5007,12 +4937,12 @@
  "netGaming:255857": {
   "price": 314938.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "netGaming:255858": {
   "price": 314938.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:8j49ef": {
   "price": 1156981.0,
@@ -5032,22 +4962,22 @@
  "black:216755": {
   "price": 331785.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:216743": {
   "price": 358199.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:10090": {
   "price": 368100.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:217169": {
   "price": 1361773.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:MEM762": {
   "price": 440990.0,
@@ -5067,17 +4997,17 @@
  "mexx:dlwws8": {
   "price": 44909.0,
   "alerted": 36999.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mexx:t0sk0k": {
   "price": 174999.0,
   "alerted": 174999.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mexx:3t2sus": {
   "price": 149989.0,
   "alerted": 122499.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mexx:kjc200": {
   "price": 32999.0,
@@ -5087,12 +5017,12 @@
  "mexx:82477k": {
   "price": 67999.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mexx:eq91vb": {
   "price": 149999.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mexx:h2tzxg": {
   "price": 136999.0,
@@ -5102,7 +5032,7 @@
  "mexx:bp6hu5": {
   "price": 359999.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "armyTech:1080002508": {
   "price": 1409999.0,
@@ -5112,17 +5042,17 @@
  "armyTech:872483622": {
   "price": 376553.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:hk1y6b": {
   "price": 265500.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:o4opub": {
   "price": 265500.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:60iq41": {
   "price": 483700.0,
@@ -5132,22 +5062,22 @@
  "acuarioInsumos:1brtrf": {
   "price": 120936.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "bracatech:6374cb": {
   "price": 269852.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mexx:3kpejn": {
   "price": 70499.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mexx:lfp6ee": {
   "price": 258449.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gezatek:8pyao": {
   "price": 499990.0,
@@ -5157,22 +5087,22 @@
  "mexx:lela1o": {
   "price": 54999.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mexx:ql5l6o": {
   "price": 94999.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "bracatech:izqu09": {
   "price": 121088.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "crosshairGaming:azxgyo": {
   "price": 165794.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "compufanStore:730143318471": {
   "price": 713950.0,
@@ -5182,7 +5112,7 @@
  "rocketHard:avsqvs": {
   "price": 303313.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:tkg1k6": {
   "price": 74990.0,
@@ -5207,7 +5137,7 @@
  "gezatek:uzkwqr": {
   "price": 42990.0,
   "alerted": 42990.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:90MB1J70-M0EAY0": {
   "price": 541161.0,
@@ -5218,11 +5148,6 @@
   "price": 226216.0,
   "alerted": null,
   "seen": 1794937021
- },
- "maximus:MATE-500W": {
-  "price": 38232.0,
-  "alerted": null,
-  "seen": 1793283654
  },
  "maximus:PC-ML12-ARMADA-GAMER": {
   "price": 1323027.0,
@@ -5242,12 +5167,12 @@
  "crosshairGaming:l41gjg": {
   "price": 267603.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "crosshairGaming:waswem": {
   "price": 120079.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maximus:6950376725417": {
   "price": 52668.0,
@@ -5282,7 +5207,7 @@
  "silverHard:whmd93": {
   "price": 1883158.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:217741": {
   "price": 163919.0,
@@ -5292,27 +5217,27 @@
  "gezatek:3iar2d": {
   "price": 99990.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gezatek:suv6pz": {
   "price": 76990.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "fullh4rd:dvdx64": {
   "price": 64220.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:30ned5": {
   "price": 64220.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:4oviqm": {
   "price": 150699.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "scpHardStore:VGA532": {
   "price": 1901904.0,
@@ -5342,37 +5267,32 @@
  "hardcore:wc-111965": {
   "price": 293400.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:203311": {
   "price": 142045.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "clickGaming:5138": {
   "price": 290000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:5140": {
   "price": 419000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:5116": {
   "price": 486000.0,
   "alerted": null,
   "seen": 1795093209
  },
- "clickGaming:5117": {
-  "price": 505000.0,
-  "alerted": null,
-  "seen": 1793283654
- },
  "maxTecno:uyd37i": {
   "price": 132815.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "clickGaming:37201": {
   "price": 1308000.0,
@@ -5387,17 +5307,12 @@
  "clickGaming:7262": {
   "price": 1139000.0,
   "alerted": null,
-  "seen": 1795870479
- },
- "clickGaming:37182": {
-  "price": 911000.0,
-  "alerted": null,
-  "seen": 1793283654
+  "seen": 1795898912
  },
  "clickGaming:7735": {
   "price": 1027000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:33764": {
   "price": 1040000.0,
@@ -5412,12 +5327,12 @@
  "clickGaming:37190": {
   "price": 1074000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:23983": {
   "price": 1094000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:2058": {
   "price": 1103000.0,
@@ -5437,7 +5352,7 @@
  "maxTecno:kfq5en": {
   "price": 1024098.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:uxtk6v": {
   "price": 1020660.0,
@@ -5452,17 +5367,17 @@
  "scpHardStore:MEM688": {
   "price": 466913.0,
   "alerted": 456.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:h85j1o": {
   "price": 457575.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:218324": {
   "price": 305691.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:PC-CUSTOM-MODELO-16": {
   "price": 2012129.0,
@@ -5472,12 +5387,12 @@
  "crosshairGaming:x2cm91": {
   "price": 294140.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:ssg7yx": {
   "price": 1265325.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:nbi5oj": {
   "price": 1738735.0,
@@ -5507,17 +5422,17 @@
  "mexx:dql0zu": {
   "price": 73789.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "silverHard:a8wonp": {
   "price": 251406.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:MEM740": {
   "price": 256537.0,
   "alerted": 272.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:903poz": {
   "price": 1042546.0,
@@ -5527,12 +5442,12 @@
  "armyTech:427236542": {
   "price": 999746.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:2chwbv": {
   "price": 1025573.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:7742": {
   "price": 1090000.0,
@@ -5542,12 +5457,12 @@
  "clickGaming:37193": {
   "price": 1064000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-34155": {
   "price": 104260.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "noxie:c1qusi": {
   "price": 500000.0,
@@ -5565,9 +5480,9 @@
   "seen": 1795870479
  },
  "gorilaGames:mqlrm1": {
-  "price": 1085500.0,
+  "price": 1132950.0,
   "alerted": null,
-  "seen": 1794627019
+  "seen": 1795898912
  },
  "rocketHard:nsokyu": {
   "price": 1076933.0,
@@ -5582,17 +5497,17 @@
  "clickGaming:32506": {
   "price": 1902000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hydraxtreme:qkjiiz": {
   "price": 1124900.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:GV-N5070GAMING-OC-12GD": {
   "price": 1817944.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:uu6gqr": {
   "price": 1808355.0,
@@ -5607,12 +5522,12 @@
  "enjoyComputer:wc-34161": {
   "price": 177410.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "enjoyComputer:wc-34169": {
   "price": 994450.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "enjoyComputer:wc-34170": {
   "price": 257310.0,
@@ -5627,87 +5542,87 @@
  "enjoyComputer:wc-34173": {
   "price": 228880.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamerfactory:crjz1i": {
   "price": 127700.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "portalTech:5ai5v3": {
   "price": 207000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "portalTech:5lzgpl": {
   "price": 199000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "portalTech:dhby12": {
   "price": 105000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "portalTech:g5ztwg": {
   "price": 305000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "portalTech:mkkqwu": {
   "price": 113000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:219847": {
   "price": 1624164.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:902hw9": {
   "price": 1090450.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "auragamer:qdlh29": {
   "price": 983499.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardloots:pcc0hw": {
   "price": 1017953.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "auragamer:q2phtp": {
   "price": 985821.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardloots:kicv34": {
   "price": 1020356.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:oi4jl": {
   "price": 1053732.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "goldenTech:vpw742": {
   "price": 1106179.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:jp7j3y": {
   "price": 146140.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "bithard:tgpanu": {
   "price": 1068036.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:15941": {
   "price": 99000.0,
@@ -5717,37 +5632,32 @@
  "silverHard:d0gxy6": {
   "price": 1037328.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA956": {
   "price": 1058498.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "netGaming:250493": {
   "price": 1098552.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gorilaGames:wubwns": {
-  "price": 1119150.0,
+  "price": 1115700.0,
   "alerted": null,
-  "seen": 1795870479
- },
- "hypergaming:b397c0": {
-  "price": 503141.0,
-  "alerted": null,
-  "seen": 1793303054
+  "seen": 1795898912
  },
  "gezatek:vfr9rx": {
   "price": 929990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:380677": {
   "price": 94990.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "noxie:ymhgcx": {
   "price": 485878.0,
@@ -5767,27 +5677,27 @@
  "logg:pmhp6c": {
   "price": 259999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:4xab7a": {
   "price": 132120.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "fullh4rd:dvfurt": {
   "price": 132120.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "fullh4rd:dveipx": {
   "price": 414387.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvegdd": {
   "price": 1090450.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:7926": {
   "price": 123000.0,
@@ -5802,17 +5712,17 @@
  "mexx:iotbh4": {
   "price": 967099.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:ux2xjq": {
   "price": 414387.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingPoint:w36doa": {
   "price": 416648.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:xgg2v": {
   "price": 176049.0,
@@ -5822,27 +5732,27 @@
  "ignatech:10408": {
   "price": 275222.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:10409": {
   "price": 275222.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:8098": {
   "price": 339011.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:8137": {
   "price": 406752.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:12332": {
   "price": 489544.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:8581": {
   "price": 1515261.0,
@@ -5862,27 +5772,27 @@
  "ignatech:11514": {
   "price": 1058647.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:11515": {
   "price": 1056154.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "integradosargentinos:158556": {
   "price": 868000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "integradosargentinos:127315": {
   "price": 1630999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:212980": {
   "price": 1933028.0,
   "alerted": 1138742.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:212981": {
   "price": 1839216.0,
@@ -5892,12 +5802,12 @@
  "black:212987": {
   "price": 1900844.0,
   "alerted": 1204468.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:212986": {
   "price": 1898415.0,
   "alerted": 1209608.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "enjoyComputer:wc-33764": {
   "price": 487050.0,
@@ -5907,17 +5817,17 @@
  "enjoyComputer:wc-31404": {
   "price": 1027860.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "megatek:289995243": {
   "price": 415280.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:wk4i0b": {
   "price": 449990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:qe9yrd": {
   "price": 162999.0,
@@ -5937,7 +5847,7 @@
  "amonpulTeam:mqbo8r": {
   "price": 391937.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:10508": {
   "price": 493693.0,
@@ -5947,17 +5857,17 @@
  "noxie:z01g4t": {
   "price": 969999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:MEM673": {
   "price": 391931.0,
   "alerted": 334.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:1fg9y5": {
   "price": 384093.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "shopGamer:3ny9h8": {
   "price": 1153410.0,
@@ -5967,37 +5877,37 @@
  "gamerfactory:i2gny8": {
   "price": 176300.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamingCity:14237": {
   "price": 299900.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamingCity:14511": {
   "price": 303209.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamingPoint:6y0g9l": {
   "price": 179771.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamingPoint:a3zkop": {
   "price": 119300.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamingPoint:izujpq": {
   "price": 290163.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gezatek:lsnkoc": {
   "price": 209990.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gezatek:lww0rh": {
   "price": 84990.0,
@@ -6005,14 +5915,14 @@
   "seen": 1793544945
  },
  "gorilaGames:jih062": {
-  "price": 175800.0,
+  "price": 175250.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gorilaGames:vsz9fk": {
-  "price": 127350.0,
+  "price": 126950.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "thegamershop:gdnmag": {
   "price": 232000.0,
@@ -6022,7 +5932,7 @@
  "ignatech:8587": {
   "price": 1102867.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:11386": {
   "price": 1795332.0,
@@ -6032,12 +5942,12 @@
  "ignatech:2870": {
   "price": 76099.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:2871": {
   "price": 86458.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:18467": {
   "price": 103590.0,
@@ -6052,42 +5962,37 @@
  "auragamer:hrc8ag": {
   "price": 261868.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardloots:l85e8b": {
   "price": 271042.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bithard:uhbmdi": {
   "price": 281081.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:38629": {
   "price": 301000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:c9mm33": {
   "price": 394050.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:amh8m6": {
   "price": 439990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:38634": {
   "price": 487000.0,
   "alerted": null,
   "seen": 1795543689
- },
- "auragamer:69qa0o": {
-  "price": 493315.0,
-  "alerted": null,
-  "seen": 1793283654
  },
  "megasoft:ijjbu1": {
   "price": 1503675.0,
@@ -6102,22 +6007,22 @@
  "crosshairGaming:bxvxb1": {
   "price": 284746.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingPoint:fjrc0r": {
   "price": 293629.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:cau897": {
   "price": 280077.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "netGaming:257852": {
   "price": 327510.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "katech:45l6pc": {
   "price": 488720.0,
@@ -6142,7 +6047,7 @@
  "ignatech:12381": {
   "price": 286208.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:jwtutb": {
   "price": 1808270.0,
@@ -6152,7 +6057,7 @@
  "bracatech:x5ylsa": {
   "price": 394051.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:qakm4n": {
   "price": 1514757.0,
@@ -6167,7 +6072,7 @@
  "xtpc:jx3e1p": {
   "price": 1552086.0,
   "alerted": 1385090.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:8606": {
   "price": 1545459.0,
@@ -6182,22 +6087,22 @@
  "gezatek:u1u3f5": {
   "price": 1699990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:qut0ib": {
   "price": 1749990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:pvm0k6": {
   "price": 1799990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:5frf2e": {
   "price": 1849990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:wcabvu": {
   "price": 1799990.0,
@@ -6210,14 +6115,14 @@
   "seen": 1795019177
  },
  "gorilaGames:lq29qh": {
-  "price": 294550.0,
+  "price": 293650.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvfu21": {
   "price": 1552086.0,
   "alerted": 1507747.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA623": {
   "price": 1506613.0,
@@ -6257,22 +6162,22 @@
  "gezatek:4iapex": {
   "price": 1049990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:w4yvhi": {
   "price": 1799990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:uiomks": {
   "price": 1514339.0,
   "alerted": 1477063.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:221095": {
   "price": 1680770.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "shopGamer:cerqqx": {
   "price": 1669571.0,
@@ -6297,7 +6202,7 @@
  "mexx:5vfktz": {
   "price": 1757159.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mmcomputacion:k6dkjl": {
   "price": 490050.0,
@@ -6322,12 +6227,12 @@
  "hardcore:wc-112461": {
   "price": 480850.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hfTecnologia:wc-1883": {
   "price": 99990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:thvz3h": {
   "price": 1099458.0,
@@ -6347,7 +6252,7 @@
  "acuarioInsumos:50hx5e": {
   "price": 1779819.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:212821": {
   "price": 4143846.0,
@@ -6357,72 +6262,72 @@
  "thegamershop:evqy7g": {
   "price": 1824000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:iz4xfy": {
   "price": 1837138.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:dypp3y": {
   "price": 1028748.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:1gxqzv": {
   "price": 1044591.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:okhqv": {
   "price": 1047057.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingPoint:r6msx2": {
   "price": 1096645.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:7qjduk": {
   "price": 1846529.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "rminsumos:9118": {
   "price": 1011999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "rminsumos:15366": {
   "price": 1094999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "katech:h4zu7f": {
   "price": 411720.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:movqu6": {
   "price": 1892769.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:on3zzg": {
   "price": 1931230.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvf18a": {
   "price": 1931230.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA641": {
   "price": 1874631.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:wigok7": {
   "price": 1914309.0,
@@ -6442,12 +6347,12 @@
  "clickGaming:32505": {
   "price": 1912000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gorilaGames:wp9k3l": {
-  "price": 283800.0,
+  "price": 282900.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "liontech:uyhda9": {
   "price": 333960.0,
@@ -6462,17 +6367,17 @@
  "shopGamer:l4fu2l": {
   "price": 832727.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "spaceVideojuegos:xfbo1e": {
   "price": 227000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "venex:37pki": {
   "price": 419999.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "venex:538hvf": {
   "price": 64990.0,
@@ -6482,7 +6387,7 @@
  "enjoyComputer:wc-37216": {
   "price": 1893900.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bithard:stwb7a": {
   "price": 1832816.0,
@@ -6492,7 +6397,7 @@
  "venex:diy1al": {
   "price": 124990.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "acuarioInsumos:83s6tt": {
   "price": 84116.0,
@@ -6517,7 +6422,7 @@
  "black:205624": {
   "price": 199467.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-32198": {
   "price": 179810.0,
@@ -6527,27 +6432,27 @@
  "compufanStore:4711636055338": {
   "price": 152700.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "dinobyte:gvnst5": {
   "price": 181100.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "compufanStore:4711636601382": {
   "price": 1264400.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compufanStore:4711636335645": {
   "price": 877700.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compufanStore:4711636014175": {
   "price": 1002800.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:tualgi": {
   "price": 984974.0,
@@ -6557,7 +6462,7 @@
  "compufanStore:4711636046220": {
   "price": 1600250.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "portalTech:fg55dg": {
   "price": 1780000.0,
@@ -6567,12 +6472,12 @@
  "scpHardStore:VGA968": {
   "price": 1845192.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "auragamer:sghd1f": {
   "price": 1876628.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardloots:j1uo6y": {
   "price": 1912488.0,
@@ -6592,12 +6497,12 @@
  "hfTecnologia:wc-3546": {
   "price": 839990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hfTecnologia:wc-3540": {
   "price": 949990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:7t6l9l": {
   "price": 1924400.0,
@@ -6612,17 +6517,17 @@
  "gezatek:geiwp8": {
   "price": 1849990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:9ak5ku": {
   "price": 1869269.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "rminsumos:7919": {
   "price": 1879999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:9h2xh5": {
   "price": 72430.0,
@@ -6640,14 +6545,14 @@
   "seen": 1794845402
  },
  "gorilaGames:o5az0h": {
-  "price": 413550.0,
+  "price": 412300.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingPoint:cwuvfb": {
   "price": 411711.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:14103": {
   "price": 464759.0,
@@ -6667,27 +6572,27 @@
  "scpHardStore:VGA593": {
   "price": 949553.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:12159": {
   "price": 949685.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingPoint:430czz": {
   "price": 983772.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA595": {
   "price": 1699214.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:12157": {
   "price": 1716614.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gorilaGames:q76bi9": {
   "price": 1736600.0,
@@ -6697,7 +6602,7 @@
  "maximus:9VN5070EO-00-G10": {
   "price": 1827409.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:3ej95f": {
   "price": 89990.0,
@@ -6707,27 +6612,27 @@
  "gamerfactory:txb2a3": {
   "price": 172000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:lihzq4": {
   "price": 383800.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:uva9mn": {
   "price": 389381.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:z6gjz7": {
   "price": 389381.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:w6p94e": {
   "price": 432646.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:7ene40": {
   "price": 1498453.0,
@@ -6752,42 +6657,42 @@
  "bracatech:z7cpka": {
   "price": 1023000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:r3iw7p": {
   "price": 930819.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:5yqli8": {
   "price": 930562.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:mm4yh8": {
   "price": 954687.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:hx9wc0": {
   "price": 1665230.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:wk861i": {
   "price": 1708400.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:w9vokx": {
   "price": 325703.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:9cdlkw": {
   "price": 1401114.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:utvm6e": {
   "price": 1111795.0,
@@ -6812,7 +6717,7 @@
  "shopGamer:2na3wv": {
   "price": 418446.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "shopGamer:4ekqmt": {
   "price": 1651593.0,
@@ -6822,17 +6727,17 @@
  "maxTecno:1xo0mg": {
   "price": 1907695.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:yw5v4u": {
   "price": 350000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:a0xuxc": {
-  "price": 1487300.0,
+  "price": 2050600.0,
   "alerted": null,
-  "seen": 1795170317
+  "seen": 1795898912
  },
  "silverHard:vyc63b": {
   "price": 1926081.0,
@@ -6862,7 +6767,7 @@
  "acuarioInsumos:8h941k": {
   "price": 115683.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "crosshairGaming:3wtn0e": {
   "price": 1169652.0,
@@ -6872,12 +6777,12 @@
  "thegamershop:diywar": {
   "price": 472200.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:tds623": {
   "price": 1096700.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:w46lub": {
   "price": 125646.0,
@@ -6885,9 +6790,9 @@
   "seen": 1793550497
  },
  "gorilaGames:uhlm57": {
-  "price": 1086550.0,
+  "price": 1083200.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:3iqebi": {
   "price": 490700.0,
@@ -6897,7 +6802,7 @@
  "compufanStore:4711581490475": {
   "price": 1496650.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compufanStore:4713436175964": {
   "price": 963600.0,
@@ -6926,13 +6831,13 @@
  },
  "noxie:ktrl47": {
   "price": 1582531.0,
-  "alerted": null,
-  "seen": 1795870479
+  "alerted": 1582531.0,
+  "seen": 1795898912
  },
  "noxie:t8vesl": {
   "price": 929999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:47vckm": {
   "price": 1933204.0,
@@ -6942,12 +6847,12 @@
  "fullh4rd:dvdx47": {
   "price": 486560.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "liontech:7fozir": {
   "price": 96000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "clickGaming:38799": {
   "price": 918000.0,
@@ -6967,17 +6872,17 @@
  "katech:mjqwml": {
   "price": 273560.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:cbfkg": {
   "price": 452184.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hydraxtreme:kob04v": {
   "price": 1700000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:cydntk": {
   "price": 59990.0,
@@ -6985,14 +6890,14 @@
   "seen": 1794471326
  },
  "gorilaGames:fq9508": {
-  "price": 1014000.0,
+  "price": 1010900.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:socrzb": {
   "price": 1848500.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:221022": {
   "price": 322499.0,
@@ -7002,17 +6907,17 @@
  "compugarden:3bvnx0": {
   "price": 287261.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:x6xii1": {
   "price": 287261.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:fpl35j": {
   "price": 298101.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:8586": {
   "price": 1941532.0,
@@ -7042,12 +6947,12 @@
  "bithard:6a7dwp": {
   "price": 111346.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "bithard:aj7yg8": {
   "price": 240894.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "clickGaming:743": {
   "price": 126000.0,
@@ -7102,7 +7007,7 @@
  "ignatech:7942": {
   "price": 208922.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "armyTech:521842728": {
   "price": 1904501.0,
@@ -7117,7 +7022,7 @@
  "mmcomputacion:9i2j4f": {
   "price": 456900.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mmcomputacion:m0j2n4": {
   "price": 858450.0,
@@ -7127,7 +7032,7 @@
  "compel:mf7m5b": {
   "price": 1035202.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gorilaGames:j53niq": {
   "price": 243150.0,
@@ -7157,7 +7062,7 @@
  "logg:z9c4ju": {
   "price": 214999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "logg:qgbn1u": {
   "price": 999999.0,
@@ -7167,7 +7072,7 @@
  "logg:qrsxwc": {
   "price": 999999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:222128": {
   "price": 292563.0,
@@ -7177,17 +7082,17 @@
  "gamerfactory:jukzdb": {
   "price": 1570200.0,
   "alerted": 1546000.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:mnkvcn": {
   "price": 1665690.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:205622": {
-  "price": 119325.0,
+  "price": 135956.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "acuarioInsumos:2rnjys": {
   "price": 528690.0,
@@ -7207,7 +7112,7 @@
  "shopGamer:bizrgk": {
   "price": 1025945.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mmcomputacion:u8ajcg": {
   "price": 1117450.0,
@@ -7217,17 +7122,17 @@
  "gamingPoint:3vqr0s": {
   "price": 1760448.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "shopGamer:sf5z0d": {
   "price": 1835919.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:222269": {
   "price": 329686.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:7shz1p": {
   "price": 999999.0,
@@ -7237,7 +7142,7 @@
  "mmcomputacion:bhfkwa": {
   "price": 1083350.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:3d2po0": {
   "price": 972822.0,
@@ -7252,7 +7157,7 @@
  "compel:3vaaox": {
   "price": 273786.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hydraxtreme:vm0xzt": {
   "price": 1633400.0,
@@ -7262,32 +7167,32 @@
  "ignatech:11372": {
   "price": 1843565.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:hqwvh9": {
   "price": 1815669.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:j3uosh": {
   "price": 348299.0,
   "alerted": 320799.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:xvy5qk": {
   "price": 439576.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:222387": {
   "price": 441589.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "spaceVideojuegos:qyrggh": {
   "price": 1012000.0,
   "alerted": 969000.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:222424": {
   "price": 1366256.0,
@@ -7312,17 +7217,12 @@
  "ignatech:13168": {
   "price": 281734.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:iwdnsm": {
   "price": 1039667.0,
   "alerted": null,
   "seen": 1795606713
- },
- "compugarden:s9c1w8": {
-  "price": 976721.0,
-  "alerted": null,
-  "seen": 1793283654
  },
  "shopGamer:att2y7": {
   "price": 1048172.0,
@@ -7332,17 +7232,17 @@
  "noxie:vz7k9o": {
   "price": 1634525.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:125102": {
   "price": 1819322.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:193022": {
   "price": 281841.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "noxie:a8t9ys": {
   "price": 166500.0,
@@ -7367,12 +7267,12 @@
  "integradosargentinos:158470": {
   "price": 1038093.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:c1oi8d": {
   "price": 1017158.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:DUAL-RTX5060TI-08G": {
   "price": 998709.0,
@@ -7382,7 +7282,7 @@
  "rminsumos:3644": {
   "price": 1089999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:222540": {
   "price": 1171252.0,
@@ -7412,7 +7312,7 @@
  "black:222831": {
   "price": 339635.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:222678": {
   "price": 1435012.0,
@@ -7427,7 +7327,7 @@
  "clickGaming:37199": {
   "price": 1058000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "portalTech:2ankfj": {
   "price": 500000.0,
@@ -7457,7 +7357,7 @@
  "compufanStore:840006685456": {
   "price": 235200.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "dinobyte:46wfdb": {
   "price": 93800.0,
@@ -7477,32 +7377,32 @@
  "silverHard:jdaple": {
   "price": 257540.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:MEM807": {
   "price": 262796.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:kckqbt": {
   "price": 251953.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:MEM809": {
   "price": 257095.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:x9rbzw": {
   "price": 422572.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:MEM808": {
   "price": 431196.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvv1hi": {
   "price": 144790.0,
@@ -7532,12 +7432,12 @@
  "mexx:9t1mz9": {
   "price": 149999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "katech:hwu7bg": {
   "price": 266260.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:oped89": {
   "price": 493410.0,
@@ -7552,7 +7452,7 @@
  "auragamer:1lbv1f": {
   "price": 1455395.0,
   "alerted": 1455395.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardloots:h9o88q": {
   "price": 1469301.0,
@@ -7587,52 +7487,37 @@
  "wiztech:beqtiz": {
   "price": 885000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "wiztech:2rj7vc": {
   "price": 939000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "wiztech:la9kav": {
   "price": 989000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "wiztech:4v55dp": {
   "price": 999000.0,
   "alerted": null,
-  "seen": 1795870479
- },
- "compugarden:181828": {
-  "price": 433713.0,
-  "alerted": null,
-  "seen": 1793283654
- },
- "compugarden:181833": {
-  "price": 452796.0,
-  "alerted": null,
-  "seen": 1793283654
+  "seen": 1795898912
  },
  "mmcomputacion:m9bqp8": {
-  "price": 1056450.0,
+  "price": 1031050.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:GV-N5060GAMING-OC-8GD": {
   "price": 1063620.0,
   "alerted": null,
   "seen": 1794310350
  },
- "xtpc:licvhl": {
-  "price": 70760.0,
-  "alerted": null,
-  "seen": 1793283654
- },
  "katech:srl2co": {
   "price": 300980.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "backupComputacion:3dd9r2": {
   "price": 332400.0,
@@ -7669,11 +7554,6 @@
   "alerted": null,
   "seen": 1793317143
  },
- "mexx:hg8tfu": {
-  "price": 685239.0,
-  "alerted": null,
-  "seen": 1793283654
- },
  "maxTecno:v5wu8h": {
   "price": 183160.0,
   "alerted": null,
@@ -7694,20 +7574,15 @@
   "alerted": null,
   "seen": 1793329136
  },
- "compufanStore:4711387723609": {
-  "price": 502900.0,
-  "alerted": null,
-  "seen": 1793283654
- },
  "spaceVideojuegos:xxyqx3": {
   "price": 988000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:7704": {
   "price": 1910000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:38161": {
   "price": 305000.0,
@@ -7717,7 +7592,7 @@
  "hypergaming:xulfb5": {
   "price": 470800.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:4u7dd3": {
   "price": 390997.0,
@@ -7729,50 +7604,15 @@
   "alerted": null,
   "seen": 1793317143
  },
- "slotOne:ij7p24": {
-  "price": 52065.0,
-  "alerted": null,
-  "seen": 1793283654
- },
- "slotOne:l4r2a6": {
-  "price": 52065.0,
-  "alerted": null,
-  "seen": 1793283654
- },
- "slotOne:pdz2m2": {
-  "price": 35945.0,
-  "alerted": null,
-  "seen": 1793283654
- },
  "black:220431": {
   "price": 1971509.0,
   "alerted": null,
   "seen": 1793329136
  },
- "gamerfactory:2lts1u": {
-  "price": 179200.0,
-  "alerted": null,
-  "seen": 1793283654
- },
- "mexx:2lvxc2": {
-  "price": 1257589.0,
-  "alerted": null,
-  "seen": 1793283654
- },
- "slotOne:3pucz3": {
-  "price": 36270.0,
-  "alerted": null,
-  "seen": 1793283654
- },
  "thegamershop:k3mh4t": {
   "price": 75100.0,
   "alerted": null,
-  "seen": 1795838638
- },
- "dinobyte:cex9ul": {
-  "price": 91500.0,
-  "alerted": null,
-  "seen": 1793283654
+  "seen": 1795898912
  },
  "gamingCity:14873": {
   "price": 413100.0,
@@ -7783,11 +7623,6 @@
   "price": 3893650.0,
   "alerted": null,
   "seen": 1793377909
- },
- "mmcomputacion:br7pql": {
-  "price": 3156800.0,
-  "alerted": null,
-  "seen": 1793283654
  },
  "gamerfactory:cajhnr": {
   "price": 437600.0,
@@ -7822,7 +7657,7 @@
  "enjoyComputer:wc-44078": {
   "price": 280850.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "logg:codu4a": {
   "price": 269999.0,
@@ -7832,7 +7667,7 @@
  "venex:8hefln": {
   "price": 464990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:18751": {
   "price": 57059.0,
@@ -7845,9 +7680,9 @@
   "seen": 1793394050
  },
  "xtpc:bgmh01": {
-  "price": 799000.0,
+  "price": 775230.0,
   "alerted": null,
-  "seen": 1794902885
+  "seen": 1795898912
  },
  "enjoyComputer:wc-38201": {
   "price": 1122170.0,
@@ -7862,7 +7697,7 @@
  "maximus:4711377344326": {
   "price": 1007995.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-27337": {
   "price": 1082180.0,
@@ -7872,7 +7707,7 @@
  "enjoyComputer:wc-14173": {
   "price": 1124740.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:90YV0M17-MVAA00": {
   "price": 1649970.0,
@@ -7882,12 +7717,12 @@
  "wiztech:4se7rz": {
   "price": 1895000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "goldenTech:ek8wxe": {
   "price": 211458.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:222363": {
   "price": 54718.0,
@@ -7902,7 +7737,7 @@
  "xtpc:irrr23": {
   "price": 297054.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "portalTech:g7tvtl": {
   "price": 380000.0,
@@ -7912,7 +7747,7 @@
  "diamond:3484": {
   "price": 1096400.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:18750": {
   "price": 61829.0,
@@ -7932,7 +7767,7 @@
  "diamond:2690": {
   "price": 1083200.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "diamond:3300": {
   "price": 1039700.0,
@@ -7967,7 +7802,7 @@
  "thegamershop:2jwbrr": {
   "price": 169400.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:216744": {
   "price": 311535.0,
@@ -7992,7 +7827,7 @@
  "dinobyte:trnmm0": {
   "price": 171400.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:205386": {
   "price": 558618.0,
@@ -8007,7 +7842,7 @@
  "fullh4rd:dvtrd6": {
   "price": 297054.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvdvry": {
   "price": 799000.0,
@@ -8017,7 +7852,7 @@
  "bithard:g6lfja": {
   "price": 1084425.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:36994": {
   "price": 1059993.0,
@@ -8087,27 +7922,27 @@
  "tryHardware:physi1": {
   "price": 273559.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:irvtcg": {
   "price": 270288.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:item-16044": {
   "price": 322873.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:le2d2c": {
   "price": 397470.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:y6qrxb": {
   "price": 466903.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:5tnsey": {
   "price": 490672.0,
@@ -8117,12 +7952,12 @@
  "hardcore:wc-113137": {
   "price": 489000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:zers2q": {
   "price": 939999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compel:4fsgb6": {
   "price": 5687985.0,
@@ -8132,7 +7967,7 @@
  "clickGaming:5438": {
   "price": 172000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:213687": {
   "price": 178176.0,
@@ -8142,22 +7977,22 @@
  "amonpulTeam:4hoim": {
   "price": 265156.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:lg2cwh": {
   "price": 270288.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:65euvy": {
   "price": 281081.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:39261": {
   "price": 284000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:pxvwmn": {
   "price": 495594.0,
@@ -8167,7 +8002,7 @@
  "maximus:item-20788": {
   "price": 1297741.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:6afexm": {
   "price": 1026073.0,
@@ -8267,7 +8102,7 @@
  "gamingCity:18616": {
   "price": 386999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:7hu6ug": {
   "price": 1255957.0,
@@ -8597,7 +8432,7 @@
  "armyTech:1483433088": {
   "price": 25642.0,
   "alerted": 24999.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:207444": {
   "price": 66209.0,
@@ -8642,7 +8477,7 @@
  "black:213664": {
   "price": 205002.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "armyTech:1827223553": {
   "price": 494999.0,
@@ -8652,22 +8487,22 @@
  "maximus:306-7ZPBZ23-CE0": {
   "price": 88501.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:730143316309": {
   "price": 278942.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:100-100000651POF": {
   "price": 715838.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:730143314930": {
   "price": 742446.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:90YV0LZ0-M0AA00": {
   "price": 1699983.0,
@@ -8692,7 +8527,7 @@
  "black:214230": {
   "price": 34987.0,
   "alerted": 34110.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:gtkj0f": {
   "price": 496886.0,
@@ -8727,7 +8562,7 @@
  "black:198360": {
   "price": 136276.0,
   "alerted": 132352.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "bracatech:cy2fs5": {
   "price": 86582.0,
@@ -8777,12 +8612,12 @@
  "venex:g8sxn6": {
   "price": 19990.0,
   "alerted": 19990.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:223234": {
   "price": 105724.0,
   "alerted": 102780.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gorilaGames:o4awok": {
   "price": 91700.0,
@@ -8817,17 +8652,17 @@
  "gamerfactory:f95yts": {
   "price": 283600.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:o0cmpn": {
   "price": 1499999.0,
   "alerted": 1399999.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "rminsumos:17186": {
   "price": 1023999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:l499ft": {
   "price": 1055102.0,
@@ -8837,12 +8672,12 @@
  "rminsumos:17184": {
   "price": 1758999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gorilaGames:k4m5h3": {
-  "price": 1814550.0,
+  "price": 1808950.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:306-7ZPTX27-HD8": {
   "price": 103447.0,
@@ -8867,7 +8702,7 @@
  "hardcore:wc-110878": {
   "price": 180115.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maximus:10840006653858": {
   "price": 276442.0,
@@ -8887,7 +8722,7 @@
  "maximus:840006654001": {
   "price": 351499.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:GP-UD850GM-PG5-V2": {
   "price": 164997.0,
@@ -8907,7 +8742,7 @@
  "acuarioInsumos:c4n3z5": {
   "price": 135801.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:198358": {
   "price": 129623.0,
@@ -8927,12 +8762,12 @@
  "acuarioInsumos:s1mdnb": {
   "price": 29593.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gezatek:1oyw5k": {
   "price": 74990.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "armyTech:883443221": {
   "price": 89999.0,
@@ -8982,22 +8817,22 @@
  "crosshairGaming:gl0xl": {
   "price": 290784.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:e8m31y": {
   "price": 352199.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:3x7koq": {
   "price": 378137.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:g2cy41": {
   "price": 479635.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:102134": {
   "price": 1400212.0,
@@ -9017,7 +8852,7 @@
  "megasoft:ffczzj": {
   "price": 478242.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:myaoll": {
   "price": 469854.0,
@@ -9027,7 +8862,7 @@
  "gamingCity:14100": {
   "price": 485100.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "rminsumos:7805": {
   "price": 1566999.0,
@@ -9037,27 +8872,27 @@
  "mmcomputacion:nsqonm": {
   "price": 1688350.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:223817": {
   "price": 1536224.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:m19ol7": {
   "price": 978210.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:hmksg3": {
   "price": 1750510.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mmcomputacion:ebc10k": {
   "price": 1810050.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:198704": {
   "price": 100380.0,
@@ -9072,12 +8907,12 @@
  "enjoyComputer:wc-44484": {
   "price": 416070.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:KF560C36BBEA-8": {
   "price": 418949.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "megasoft:q78q0h": {
   "price": 484011.0,
@@ -9092,12 +8927,12 @@
  "enjoyComputer:wc-44480": {
   "price": 1008120.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-44481": {
   "price": 1695030.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:fhmoen": {
   "price": 230409.0,
@@ -9267,27 +9102,27 @@
  "fullh4rd:dvef0f": {
   "price": 978210.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:h7wto7": {
   "price": 1027788.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:49gq10": {
-  "price": 989250.0,
+  "price": 1006610.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:manujc": {
   "price": 1054141.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-37233": {
   "price": 985610.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:3gizxc": {
   "price": 1603782.0,
@@ -9297,7 +9132,7 @@
  "fullh4rd:dvf5rw": {
   "price": 1750510.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:szhtmv": {
   "price": 1640021.0,
@@ -9317,12 +9152,12 @@
  "maxTecno:s044vx": {
   "price": 437834.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:p5zqyl": {
   "price": 460720.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:18631": {
   "price": 485991.0,
@@ -9336,13 +9171,13 @@
  },
  "liontech:vt8hn2": {
   "price": 1616000.0,
-  "alerted": null,
-  "seen": 1795870479
+  "alerted": 1616000.0,
+  "seen": 1795898912
  },
  "mmcomputacion:tq6t0t": {
   "price": 894700.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:z9ihvu": {
   "price": 899999.0,
@@ -9352,7 +9187,7 @@
  "venex:9cjy3v": {
   "price": 1204999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compufanStore:COMBO118": {
   "price": 1026550.0,
@@ -9362,12 +9197,12 @@
  "maximus:912-V536-022": {
   "price": 1115054.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:hjxnfd": {
   "price": 1898222.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:3bwf8f": {
   "price": 99999.0,
@@ -9377,12 +9212,12 @@
  "noxie:9n4gtz": {
   "price": 99999.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "spaceVideojuegos:8dzkrv": {
   "price": 94000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "fullh4rd:dvfuzh": {
   "price": 129980.0,
@@ -9432,7 +9267,7 @@
  "venex:v3erlv": {
   "price": 84990.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "enjoyComputer:wc-44485": {
   "price": 224440.0,
@@ -9442,7 +9277,7 @@
  "maximus:911-7E28-020": {
   "price": 139877.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:911-7E30-009": {
   "price": 198369.0,
@@ -9617,7 +9452,7 @@
  "dinobyte:nqb1nl": {
   "price": 113800.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "gamingPoint:uuocqe": {
   "price": 105444.0,
@@ -9637,7 +9472,7 @@
  "silverHard:fcgmhl": {
   "price": 106063.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:207236": {
   "price": 122394.0,
@@ -9657,7 +9492,7 @@
  "katech:f5s1tz": {
   "price": 103840.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "thegamershop:5k84xd": {
   "price": 98800.0,
@@ -9730,9 +9565,9 @@
   "seen": 1793981665
  },
  "fullh4rd:dveeal": {
-  "price": 989250.0,
+  "price": 1006607.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:197325": {
   "price": 685157.0,
@@ -9767,7 +9602,7 @@
  "ignatech:13346": {
   "price": 1067297.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "dinobyte:xzdyf5": {
   "price": 563400.0,
@@ -9782,7 +9617,7 @@
  "gamerfactory:ow5b7w": {
   "price": 110000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "portalTech:k706bt": {
   "price": 1250000.0,
@@ -9800,9 +9635,9 @@
   "seen": 1794502393
  },
  "enjoyComputer:wc-44933": {
-  "price": 460800.0,
+  "price": 488320.0,
   "alerted": null,
-  "seen": 1795606713
+  "seen": 1795898912
  },
  "maximus:90-GA5VZZ-00UANZ-Blackbox": {
   "price": 1543500.0,
@@ -9837,7 +9672,7 @@
  "acuarioInsumos:c8uhtq": {
   "price": 147386.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "diamond:953": {
   "price": 42000.0,
@@ -9847,7 +9682,7 @@
  "venex:b40ooc": {
   "price": 287990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:222050": {
   "price": 5162325.0,
@@ -9862,7 +9697,7 @@
  "wiztech:oisojl": {
   "price": 2589000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:wuejuk": {
   "price": 242517.0,
@@ -9872,12 +9707,12 @@
  "netGaming:249823": {
   "price": 285740.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:345boe": {
   "price": 459200.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:PSU458": {
   "price": 254049.0,
@@ -9902,7 +9737,7 @@
  "scpHardStore:VGA501": {
   "price": 1122857.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA525": {
   "price": 1118393.0,
@@ -9912,7 +9747,7 @@
  "amonpulTeam:u0jhr0": {
   "price": 1714230.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "rminsumos:8193": {
   "price": 284999.0,
@@ -9967,17 +9802,17 @@
  "fullh4rd:dvtsst": {
   "price": 113550.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "fullh4rd:dvdwhu": {
   "price": 242517.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvdwht": {
   "price": 459200.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:9fujv2": {
   "price": 598367.0,
@@ -10107,7 +9942,7 @@
  "gamerfactory:tog74p": {
   "price": 1129800.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:j70flq": {
   "price": 1900943.0,
@@ -10137,7 +9972,7 @@
  "maximus:CM-W930-SF": {
   "price": 79919.0,
   "alerted": 79919.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:CMH16GX5M1D6000Z38": {
   "price": 573534.0,
@@ -10247,12 +10082,12 @@
  "scpHardStore:VGA977": {
   "price": 1044307.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingPoint:7ra4g4": {
   "price": 1086256.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardcore:wc-113519": {
   "price": 47400.0,
@@ -10297,7 +10132,7 @@
  "silverHard:dy5e1b": {
   "price": 1023421.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:234491": {
   "price": 5299612.0,
@@ -10407,7 +10242,7 @@
  "xtpc:5icmz3": {
   "price": 486560.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:212950": {
   "price": 1241202.0,
@@ -10587,7 +10422,7 @@
  "maximus:item-14890": {
   "price": 266352.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:32491": {
   "price": 191000.0,
@@ -10687,12 +10522,12 @@
  "venex:1b87er": {
   "price": 159990.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "venex:u1x383": {
   "price": 164990.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "katech:bmnp8j": {
   "price": 133640.0,
@@ -10705,9 +10540,9 @@
   "seen": 1795870479
  },
  "mmcomputacion:ihxh9a": {
-  "price": 1048150.0,
+  "price": 1039550.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingPoint:51xgb7": {
   "price": 341406.0,
@@ -10777,7 +10612,7 @@
  "xtpc:sviikz": {
   "price": 116380.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "thegamershop:9o6wt2": {
   "price": 1273500.0,
@@ -10892,7 +10727,7 @@
  "gamingPoint:hr0pfj": {
   "price": 207460.0,
   "alerted": 199238.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "acuarioInsumos:gswjfw": {
   "price": 1699577.0,
@@ -10927,7 +10762,7 @@
  "diamond:3643": {
   "price": 316100.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:37625": {
   "price": 295322.0,
@@ -10947,7 +10782,7 @@
  "goldenTech:iury7q": {
   "price": 1149004.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:lo3i7r": {
   "price": 851900.0,
@@ -10957,12 +10792,12 @@
  "goldenTech:33ddlr": {
   "price": 992326.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "goldenTech:a45kzo": {
   "price": 1775756.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "dinobyte:vcfany": {
   "price": 29800.0,
@@ -11007,7 +10842,7 @@
  "venex:2ivmrb": {
   "price": 49990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:4jevsu": {
   "price": 3278146.0,
@@ -11017,7 +10852,7 @@
  "portalTech:3k3cx0": {
   "price": 63000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "crosshairGaming:wuf4ut": {
   "price": 187916.0,
@@ -11067,12 +10902,12 @@
  "katech:y80iq8": {
   "price": 283610.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:d3u9kd": {
   "price": 1404434.0,
   "alerted": 1404434.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "armyTech:77065444": {
   "price": 904860.0,
@@ -11082,12 +10917,12 @@
  "armyTech:769163570": {
   "price": 869571.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "armyTech:1451941642": {
   "price": 1010602.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:90YV0MP0-M0AA00": {
   "price": 1082552.0,
@@ -11107,17 +10942,17 @@
  "slotOne:hp25zz": {
   "price": 1587196.0,
   "alerted": 1556074.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:9xjwkr": {
   "price": 1041373.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:fq4s2f": {
   "price": 1041373.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:veoo2h": {
   "price": 325810.0,
@@ -11137,7 +10972,7 @@
  "enjoyComputer:wc-37228": {
   "price": 1802640.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:18934": {
   "price": 322200.0,
@@ -11212,7 +11047,7 @@
  "clickGaming:38803": {
   "price": 984000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:pme2k2": {
   "price": 145080.0,
@@ -11222,7 +11057,7 @@
  "slotOne:mc0pln": {
   "price": 1759561.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:S78-440N070-P83": {
   "price": 69939.0,
@@ -11292,7 +11127,7 @@
  "dinobyte:rlrbi0": {
   "price": 196600.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "ignatech:9409": {
   "price": 2886147.0,
@@ -11327,7 +11162,7 @@
  "enjoyComputer:wc-23706": {
   "price": 181450.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:205143": {
   "price": 2950912.0,
@@ -11387,12 +11222,12 @@
  "ignatech:8074": {
   "price": 334363.0,
   "alerted": 125464.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "ignatech:8075": {
   "price": 131058.0,
   "alerted": 125464.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "spaceVideojuegos:vd1h37": {
   "price": 39000.0,
@@ -11407,7 +11242,7 @@
  "crosshairGaming:6v4xx9": {
   "price": 182158.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:223034": {
   "price": 936542.0,
@@ -11422,7 +11257,7 @@
  "enjoyComputer:wc-37614": {
   "price": 192320.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maxTecno:pb6y72": {
   "price": 263658.0,
@@ -11452,7 +11287,7 @@
  "gamerfactory:rochw7": {
   "price": 191300.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mexx:ywc1xe": {
   "price": 68499.0,
@@ -11462,7 +11297,7 @@
  "xtpc:8eelm3": {
   "price": 189140.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "compel:iut7qf": {
   "price": 2466271.0,
@@ -11482,12 +11317,12 @@
  "noxie:aprr7z": {
   "price": 268139.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "noxie:lo0ocl": {
   "price": 268139.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "noxie:11839v": {
   "price": 1199999.0,
@@ -11502,7 +11337,7 @@
  "venex:xrtu27": {
   "price": 1089999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "goldenTech:etclub": {
   "price": 1874910.0,
@@ -11517,7 +11352,7 @@
  "silverHard:1l6ma3": {
   "price": 176821.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "acuarioInsumos:9mvca9": {
   "price": 119701.0,
@@ -11537,12 +11372,12 @@
  "acuarioInsumos:ju1yl": {
   "price": 481285.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "shopGamer:cejmda": {
   "price": 450846.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "rminsumos:11279": {
   "price": 127999.0,
@@ -11607,7 +11442,7 @@
  "armyTech:689624026": {
   "price": 327809.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mexx:5y1z9b": {
   "price": 1023909.0,
@@ -11635,9 +11470,9 @@
   "seen": 1794937021
  },
  "fullh4rd:dvfu72": {
-  "price": 189141.0,
+  "price": 189140.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "compufanStore:840006663164": {
   "price": 457800.0,
@@ -11707,7 +11542,7 @@
  "slotOne:nkj866": {
   "price": 1106807.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:a3pz3e": {
   "price": 1499999.0,
@@ -11722,7 +11557,7 @@
  "logg:z9g792": {
   "price": 309999.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "bracatech:ws905e": {
   "price": 89725.0,
@@ -11745,9 +11580,9 @@
   "seen": 1795093209
  },
  "xtpc:f4xi9u": {
-  "price": 94451.0,
+  "price": 102090.0,
   "alerted": null,
-  "seen": 1795501461
+  "seen": 1795898912
  },
  "wiztech:9hqkbp": {
   "price": 69000.0,
@@ -11847,7 +11682,7 @@
  "megasoft:msxuuj": {
   "price": 38289.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mexx:tup73": {
   "price": 992909.0,
@@ -11857,12 +11692,12 @@
  "armyTech:1292088862": {
   "price": 401201.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "armyTech:1315703637": {
   "price": 401201.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "compugarden:adez96": {
   "price": 99353.0,
@@ -11872,37 +11707,37 @@
  "gamingPoint:sdipeu": {
   "price": 129183.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "armyTech:1810742636": {
   "price": 520787.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "armyTech:186158267": {
   "price": 807397.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "armyTech:219313236": {
   "price": 520787.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "armyTech:491756676": {
   "price": 807397.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "crosshairGaming:1dpq6v": {
   "price": 119139.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:r5hast": {
   "price": 133489.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mexx:kkvneg": {
   "price": 889199.0,
@@ -11942,7 +11777,7 @@
  "clickGaming:677": {
   "price": 155000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "compugarden:cytozq": {
   "price": 126627.0,
@@ -11952,7 +11787,7 @@
  "crosshairGaming:ezo1zq": {
   "price": 142553.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "diamond:1724": {
   "price": 554000.0,
@@ -11967,7 +11802,7 @@
  "gamingPoint:g0s5d3": {
   "price": 154571.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "goldenTech:bnxjk3": {
   "price": 145281.0,
@@ -11975,9 +11810,9 @@
   "seen": 1795042927
  },
  "gorilaGames:b403yu": {
-  "price": 127600.0,
+  "price": 127200.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "bracatech:5h0p33": {
   "price": 137516.0,
@@ -11987,12 +11822,12 @@
  "maxTecno:ijcxu5": {
   "price": 159723.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "thegamershop:gdjlnb": {
   "price": 148200.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maxTecno:qfeiyt": {
   "price": 6729999.0,
@@ -12002,7 +11837,7 @@
  "venex:or9t8k": {
   "price": 859999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:4qzqxy": {
   "price": 1084374.0,
@@ -12012,57 +11847,57 @@
  "venex:mvo9vi": {
   "price": 854990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:thi7mo": {
   "price": 859999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:d54v14": {
   "price": 869999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:p7reck": {
   "price": 919990.0,
-  "alerted": null,
-  "seen": 1795870479
+  "alerted": 919990.0,
+  "seen": 1795898912
  },
  "venex:uc46ag": {
   "price": 999999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hypergaming:jmuh6q": {
   "price": 997100.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:aeafz4": {
   "price": 984990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:uz17tu": {
   "price": 959999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "netGaming:249877": {
   "price": 1084874.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:9b8yep": {
   "price": 1649990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:ca82ho": {
   "price": 1699999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:tq23gh": {
   "price": 95930.0,
@@ -12267,7 +12102,7 @@
  "silverHard:k29d3l": {
   "price": 140118.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mexx:xj5rn2": {
   "price": 487059.0,
@@ -12307,12 +12142,12 @@
  "logg:3v5c6k": {
   "price": 1699999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:w1fren": {
   "price": 1879990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:lkc3zv": {
   "price": 1769990.0,
@@ -12320,29 +12155,29 @@
   "seen": 1795019177
  },
  "fullh4rd:dwec4x": {
-  "price": 97900.0,
+  "price": 97910.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "fullh4rd:dvehyb": {
   "price": 102090.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "silverHard:wy20ny": {
   "price": 93034.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "diamond:2168": {
   "price": 126100.0,
   "alerted": 122300.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "diamond:2167": {
   "price": 118200.0,
   "alerted": 114600.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:ac4tts": {
   "price": 216283.0,
@@ -12377,12 +12212,12 @@
  "gezatek:1o85la": {
   "price": 1099990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:lldyxs": {
   "price": 1099999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "logg:odfz4t": {
   "price": 1100000.0,
@@ -12392,7 +12227,7 @@
  "portalTech:w76sqe": {
   "price": 1100000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "diamond:2814": {
   "price": 1101600.0,
@@ -12402,7 +12237,7 @@
  "venex:1kyc3u": {
   "price": 1774990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:hm9pjk": {
   "price": 88643.0,
@@ -12572,17 +12407,17 @@
  "enjoyComputer:wc-44034": {
   "price": 1862490.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA658": {
   "price": 1921589.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:5j3bsk": {
   "price": 1060763.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:912-V536-026": {
   "price": 1103089.0,
@@ -12617,7 +12452,7 @@
  "diamond:1801": {
   "price": 43000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "enjoyComputer:wc-37527": {
   "price": 3184920.0,
@@ -12637,7 +12472,7 @@
  "tryHardware:w0t5hr": {
   "price": 192599.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:224494": {
   "price": 169062.0,
@@ -12657,12 +12492,12 @@
  "compugarden:337943": {
   "price": 267782.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:226019": {
   "price": 345457.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:ignhzj": {
   "price": 489265.0,
@@ -12672,17 +12507,17 @@
  "mexx:gfsy6d": {
   "price": 1234059.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA959": {
   "price": 997668.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:pwoiks": {
   "price": 1092100.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:7874": {
   "price": 292588.0,
@@ -12852,32 +12687,32 @@
  "thegamershop:ib5atj": {
   "price": 990000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:snykrp": {
   "price": 993500.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:8ij8wq": {
   "price": 977714.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:tllnl8": {
   "price": 1067400.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:fsy2r1": {
   "price": 1081800.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:5265": {
   "price": 58410.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingCity:19531": {
   "price": 131399.0,
@@ -12907,7 +12742,7 @@
  "gamingCity:10579": {
   "price": 101699.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "mexx:89s0ae": {
   "price": 134999.0,
@@ -12927,7 +12762,7 @@
  "mexx:cyjupb": {
   "price": 64999.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "noxie:qxmvew": {
   "price": 64709.0,
@@ -12972,12 +12807,12 @@
  "goldenTech:x9qvzh": {
   "price": 404733.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "goldenTech:vliowj": {
   "price": 409586.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:226243": {
   "price": 1657384.0,
@@ -12987,7 +12822,7 @@
  "thegamershop:3a8gp7": {
   "price": 1869700.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:nw9lc5": {
   "price": 1889947.0,
@@ -13002,42 +12837,42 @@
  "enjoyComputer:wc-44035": {
   "price": 1900230.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:8585": {
   "price": 1921846.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:aicdqf": {
   "price": 1912924.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA642": {
   "price": 1956509.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:z2h539": {
   "price": 1903700.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:r81hpj": {
   "price": 1917379.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:gea2gm": {
   "price": 1979590.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvf189": {
   "price": 1979590.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "armyTech:165199021": {
   "price": 1899894.0,
@@ -13062,7 +12897,7 @@
  "mexx:39c10j": {
   "price": 154679.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "acuarioInsumos:abloxc": {
   "price": 298384.0,
@@ -13112,7 +12947,7 @@
  "noxie:4xbltf": {
   "price": 84011.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "liontech:9jeyi": {
   "price": 758000.0,
@@ -13122,7 +12957,7 @@
  "noxie:rir2nf": {
   "price": 128664.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "black:225633": {
   "price": 234458.0,
@@ -13142,17 +12977,17 @@
  "tryHardware:knx5z7": {
   "price": 358559.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:8139": {
   "price": 365223.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:37498": {
   "price": 370368.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:91820": {
   "price": 371821.0,
@@ -13175,24 +13010,24 @@
   "seen": 1795364553
  },
  "maximus:item-16352": {
-  "price": 1585612.0,
+  "price": 1610077.0,
   "alerted": null,
-  "seen": 1795220389
+  "seen": 1795898912
  },
  "bithard:9evee8": {
   "price": 1891528.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:8584": {
   "price": 1956789.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "rminsumos:13277": {
   "price": 1939999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:fxztx9": {
   "price": 1903300.0,
@@ -13202,27 +13037,27 @@
  "clickGaming:7268": {
   "price": 1942000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:21d0xz": {
   "price": 2015580.0,
   "alerted": null,
-  "seen": 1795751987
+  "seen": 1795898912
  },
  "fullh4rd:dvtre4": {
   "price": 2015580.0,
   "alerted": null,
-  "seen": 1795751987
+  "seen": 1795898912
  },
  "netGaming:243374": {
   "price": 1945571.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "goldenTech:1mehf": {
   "price": 1959074.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:225664": {
   "price": 1981401.0,
@@ -13230,19 +13065,19 @@
   "seen": 1795696643
  },
  "gorilaGames:2j7831": {
-  "price": 1982050.0,
+  "price": 1975950.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:nsemfn": {
   "price": 831081.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:ghmu02": {
   "price": 1242401.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:341609": {
   "price": 10674.0,
@@ -13252,27 +13087,27 @@
  "xtpc:bq03wo": {
   "price": 1017890.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:9VN5060EXO-00-G10": {
   "price": 1000227.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:4jv0lp": {
   "price": 1059974.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-37225": {
   "price": 1014410.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:d68l12": {
   "price": 1037629.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:9nwuar": {
   "price": 1107727.0,
@@ -13282,7 +13117,7 @@
  "crosshairGaming:naopmw": {
   "price": 1894441.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:341150": {
   "price": 1873522.0,
@@ -13292,7 +13127,7 @@
  "tryHardware:gm07yn": {
   "price": 1817299.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:x96u4u": {
   "price": 1901143.0,
@@ -13307,7 +13142,7 @@
  "mexx:v3vgsb": {
   "price": 37999.0,
   "alerted": 37999.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "acuarioInsumos:d8fpoj": {
   "price": 1312391.0,
@@ -13407,32 +13242,32 @@
  "rminsumos:13275": {
   "price": 1987999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamerfactory:1nnnw8": {
   "price": 1988100.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:2082": {
   "price": 1991000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:23967": {
   "price": 1024000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:33762": {
   "price": 1035000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:69406": {
   "price": 1051485.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:7767": {
   "price": 1868000.0,
@@ -13442,7 +13277,7 @@
  "compugarden:36933": {
   "price": 1853649.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:nfjtp2": {
   "price": 1904286.0,
@@ -13472,12 +13307,12 @@
  "maxTecno:24eahu": {
   "price": 1992851.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "netGaming:243375": {
   "price": 1994288.0,
   "alerted": null,
-  "seen": 1795787042
+  "seen": 1795898912
  },
  "amonpulTeam:l4zuf5": {
   "price": 291612.0,
@@ -13497,7 +13332,7 @@
  "hydraxtreme:xquaq1": {
   "price": 1763500.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:1g6ihl": {
   "price": 983314.0,
@@ -13727,17 +13562,17 @@
  "compugarden:rc092i": {
   "price": 2007216.0,
   "alerted": null,
-  "seen": 1795751987
+  "seen": 1795898912
  },
  "compugarden:36965": {
   "price": 1058712.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:w23drr": {
   "price": 1130979.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "logg:8qfj0d": {
   "price": 2904992.0,
@@ -13752,7 +13587,7 @@
  "amonpulTeam:mfw8za": {
   "price": 262990.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "amonpulTeam:y2u31k": {
   "price": 99008.0,
@@ -13897,7 +13732,7 @@
  "black:226587": {
   "price": 332969.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "armyTech:1970098376": {
   "price": 94469.0,
@@ -14122,17 +13957,17 @@
  "bithard:auv0xl": {
   "price": 1974144.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "rminsumos:8219": {
   "price": 2022999.0,
   "alerted": null,
-  "seen": 1795751987
+  "seen": 1795898912
  },
  "shopGamer:rr3583": {
   "price": 2025461.0,
   "alerted": null,
-  "seen": 1795751987
+  "seen": 1795898912
  },
  "compugarden:um9mts": {
   "price": 1134592.0,
@@ -14307,7 +14142,7 @@
  "acuarioInsumos:gerkas": {
   "price": 310456.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:226761": {
   "price": 453459.0,
@@ -14317,22 +14152,22 @@
  "hardloots:cr8psg": {
   "price": 1776884.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hardloots:7fzoiq": {
   "price": 1837719.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "katech:yymsai": {
   "price": 318720.0,
   "alerted": 316970.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "slotOne:7f8usv": {
   "price": 43161.0,
   "alerted": 42315.0,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "venex:emhxga": {
   "price": 104990.0,
@@ -14342,7 +14177,7 @@
  "megasoft:2cmva7": {
   "price": 85086.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "crosshairGaming:da9dz3": {
   "price": 90482.0,
@@ -14387,67 +14222,67 @@
  "maximus:item-21251": {
   "price": 281621.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compufanStore:740617331738": {
   "price": 401050.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:item-21249": {
   "price": 1606416.0,
-  "alerted": null,
-  "seen": 1795870479
+  "alerted": 1606416.0,
+  "seen": 1795898912
  },
  "acuarioInsumos:2d197r": {
   "price": 968158.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:8jk8f9": {
   "price": 1791497.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:10vrd9": {
   "price": 1793500.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "ignatech:13821": {
   "price": 1906683.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:5xdo2v": {
   "price": 1823381.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:8jle4p": {
   "price": 1835006.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "crosshairGaming:i5mm7n": {
   "price": 1852833.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:7qjz1m": {
   "price": 144999.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "venex:lhqtnz": {
   "price": 234990.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "integradosargentinos:158557": {
   "price": 110000.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "scpHardStore:MEM725": {
   "price": 436526.0,
@@ -14462,12 +14297,12 @@
  "integradosargentinos:158293": {
   "price": 1349990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:dl47hk": {
   "price": 429999.0,
   "alerted": null,
-  "seen": 1795838638
+  "seen": 1795898912
  },
  "maxTecno:4a0tbf": {
   "price": 464937.0,
@@ -14557,22 +14392,22 @@
  "compufanStore:4711387860816": {
   "price": 1909100.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:119439": {
   "price": 1177952.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "amonpulTeam:xr23cr": {
   "price": 1075646.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "enjoyComputer:wc-11599": {
   "price": 1112820.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "xtpc:wqbwvd": {
   "price": 1115540.0,
@@ -14687,7 +14522,7 @@
  "maximus:item-21250": {
   "price": 488952.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "logg:xlsjuv": {
   "price": 1579999.0,
@@ -14702,17 +14537,17 @@
  "acuarioInsumos:2h5c27": {
   "price": 891785.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:shh5ev": {
   "price": 1063124.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:36999": {
   "price": 1078585.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "tryHardware:ls5rvx": {
   "price": 53849.0,
@@ -14722,17 +14557,17 @@
  "silverHard:tgw87m": {
   "price": 488789.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:6z58kk": {
   "price": 69786.0,
   "alerted": 69786.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "spaceVideojuegos:qm2oeg": {
   "price": 89000.0,
   "alerted": 89000.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "rocketHard:vhleha": {
   "price": 391872.0,
@@ -14740,9 +14575,9 @@
   "seen": 1795818166
  },
  "gorilaGames:4zfglx": {
-  "price": 58700.0,
+  "price": 58500.0,
   "alerted": 58700.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:m0nnn7": {
   "price": 583139.0,
@@ -14787,7 +14622,7 @@
  "spaceVideojuegos:wjrbzv": {
   "price": 110000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:559": {
   "price": 77000.0,
@@ -14807,42 +14642,42 @@
  "clickGaming:40250": {
   "price": 375000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:WC960": {
   "price": 409990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "scpHardStore:VGA573": {
   "price": 988061.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:33767": {
   "price": 1125000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:gosoxv": {
   "price": 1885809.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "portalTech:na21gx": {
   "price": 1888000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:226913": {
   "price": 611678.0,
   "alerted": 611678.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:226547": {
   "price": 621247.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mmcomputacion:v4qjid": {
   "price": 22400.0,
@@ -14862,7 +14697,7 @@
  "maxTecno:yrq59h": {
   "price": 573209.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:9hiog": {
   "price": 136560.0,
@@ -14872,12 +14707,12 @@
  "acuarioInsumos:46cfuu": {
   "price": 130927.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:6oksq3": {
   "price": 155205.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:gzf4mo": {
   "price": 130952.0,
@@ -14892,7 +14727,7 @@
  "black:226570": {
   "price": 643598.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:gcdmyq": {
   "price": 50999.0,
@@ -14912,7 +14747,7 @@
  "gamerfactory:eop1av": {
   "price": 154800.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:GB-C103GP65G5": {
   "price": 143927.0,
@@ -14927,7 +14762,7 @@
  "gezatek:71dlin": {
   "price": 66990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "noxie:1semfh": {
   "price": 489999.0,
@@ -14937,42 +14772,42 @@
  "gezatek:ucrlxd": {
   "price": 989990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:tlcwia": {
   "price": 1065977.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "hydraxtreme:jofm2u": {
   "price": 1134150.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bithard:u2msye": {
   "price": 1859916.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:7g4h8h": {
   "price": 483160.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "logg:43bax2": {
   "price": 1299999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:sxaaxi": {
   "price": 968299.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bithard:pkdu2w": {
   "price": 1121832.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "acuarioInsumos:1idqhv": {
   "price": 184905.0,
@@ -14982,156 +14817,186 @@
  "dinobyte:v363ga": {
   "price": 127800.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:213026": {
   "price": 1624164.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compufanStore:4713436175759": {
   "price": 1628800.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:4719331356408": {
   "price": 1052372.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compel:jzq4zl": {
   "price": 1074298.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maximus:GV-N506TEAGLEMAX-OC-8GD": {
   "price": 1094874.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "slotOne:8crzji": {
   "price": 1897832.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gezatek:9lwiry": {
   "price": 1899990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:36934": {
   "price": 1906042.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gamingPoint:efstss": {
   "price": 1909735.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "black:227128": {
   "price": 5463.0,
   "alerted": 5463.0,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gorilaGames:4xiq4p": {
-  "price": 69650.0,
+  "price": 69450.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:e2z3sb": {
   "price": 229448.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "goldenTech:s15y2t": {
   "price": 223060.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "mexx:6mrk7k": {
   "price": 999999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "venex:tkle65": {
   "price": 69990.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:211056": {
   "price": 104853.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "liontech:hosa0e": {
   "price": 2639900.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "thegamershop:md0kna": {
   "price": 221300.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:211071": {
   "price": 150355.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "dinobyte:810n57": {
   "price": 230000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "gorilaGames:8sa0wh": {
-  "price": 103750.0,
+  "price": 103450.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "bracatech:elk94p": {
   "price": 218861.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:1013": {
   "price": 158000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:211058": {
   "price": 100896.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "fullh4rd:dvdvs2": {
   "price": 1863580.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "maxTecno:mse7q6": {
   "price": 1389999.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "compugarden:37607": {
   "price": 379402.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "clickGaming:32199": {
   "price": 383000.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "silverHard:e2bb2s": {
   "price": 384425.0,
   "alerted": null,
-  "seen": 1795870479
+  "seen": 1795898912
  },
  "goldenTech:9ong8a": {
   "price": 1134319.0,
   "alerted": null,
   "seen": 1795870479
+ },
+ "scpHardStore:MEM817": {
+  "price": 482523.0,
+  "alerted": null,
+  "seen": 1795898912
+ },
+ "clickGaming:7270": {
+  "price": 2027000.0,
+  "alerted": null,
+  "seen": 1795898912
+ },
+ "netGaming:181623": {
+  "price": 2030549.0,
+  "alerted": null,
+  "seen": 1795898912
+ },
+ "goldenTech:35l22": {
+  "price": 2044641.0,
+  "alerted": null,
+  "seen": 1795898912
+ },
+ "compugarden:nxldzi": {
+  "price": 2057803.0,
+  "alerted": null,
+  "seen": 1795898912
+ },
+ "xtpc:um3kvi": {
+  "price": 1127050.0,
+  "alerted": null,
+  "seen": 1795898912
  }
 }
